@@ -117,6 +117,13 @@ export function createEngine(game, ctx) {
         const on = keys.indexOf(p.id) >= 0;
         if (p.online !== on) { p.online = on; changed = true; }
       });
+      // Im Wartebereich: wer weg ist, verschwindet aus der Liste (Host bleibt).
+      // Kommt das Handy zurück, meldet es sich selbst wieder an.
+      if (game.phase === 'lobby') {
+        const before = game.players.length;
+        game.players = game.players.filter((p) => p.online || p.id === game.hostId);
+        if (game.players.length !== before) changed = true;
+      }
       // Host ist weg und kommt nicht zurück? Host bleibt trotzdem, bis er weitergegeben wird.
       if (changed) {
         const R = currentRound(game);

@@ -32,6 +32,8 @@ let lastMain = '';
 let gotState = false;
 let wasActive = false;
 let helloTimer = null;
+let lastAutoJoin = 0;
+function jkey() { return 'aile.joined.' + room + (tag ? '.' + tag : ''); }
 let wakeLock = null;
 
 function L() { const me = game && byId(game.players, pid); return me ? uiLang(me) : (profile.lang === 'tr' ? 'tr' : (navigator.language || '').indexOf('tr') === 0 && !profile.name ? 'tr' : 'de'); }
@@ -321,6 +323,7 @@ function handleUi(ui, el) {
     joinError = '';
     editing = false;
     send({ type: 'join', name: profile.name, lang: profile.lang, diff: profile.diff, pron: profile.pron });
+    try { sessionStorage.setItem(jkey(), String(Date.now())); } catch (e) {}
     requestWake();
   } else if (ui === 'edit') {
     const me = byId(game.players, pid);
@@ -379,6 +382,12 @@ function start() {
       gotState = true;
       const me = byId(game.players, pid);
       if (me && joinError) joinError = '';
+      // Im Wartebereich nicht (mehr) in der Liste, obwohl beigetreten (Verbindung kurz weg, Fernseher neu geladen): still neu anmelden
+      if (!me && !editing && profile.name && game.phase === 'lobby' && Date.now() - lastAutoJoin > 3000) {
+        let joined = false;
+        try { joined = !!sessionStorage.getItem(jkey()); } catch (e) {}  // im Wartebereich gibt es kein Entfernen, also immer neu anmelden
+        if (joined) { lastAutoJoin = Date.now(); send({ type: 'join', name: profile.name, lang: profile.lang, diff: profile.diff, pron: profile.pron }); }
+      }
       if (!me || game.hostId !== pid) { menuOpen = false; }
       render();
     } else if (ev === 'priv' && data.to === pid) {
