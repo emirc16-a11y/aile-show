@@ -304,10 +304,11 @@ Ideen für spätere Runden (als eigene Bausteine): Schätz-Duell (Zahlenfragen, 
 
 - [x] Konzept und Entwurf fertig (siehe oben)
 - [x] V1 Grundgerüst – online: https://emirc16-a11y.github.io/aile-show/ (Handys: `play.html?r=RAUM`)
-- [ ] V2 Fire TV – APK gebaut (`android-tv/`, Kotlin, AGP 8.7.3, Gradle-Wrapper 8.10.2, JDK 17 unter `~/.local/jdk17`), **noch nicht auf den Stick installiert** und dort nicht getestet
+- [x] V2 Fire TV – APK (`android-tv/`, Kotlin, AGP 8.7.3, Gradle-Wrapper 8.10.2, JDK 17 unter `~/.local/jdk17`) auf dem Stick installiert, WebView Chromium 118, Familie spielt darauf
 - [x] V3 alle Runden – lokal mit TV + 3 Handys durchgespielt (Kelime richtig/falsch, Harf, Pantomime mit Pas/Zeitablauf, Finale mit Bewertung, Zwischenstand, Siegerehrung, Liga-Speichern, Host-Menü, Pause/Wiederverbinden)
 - [x] V4 länger spielen – Spiellänge kurz/normal/lang, Inhalte ohne Wiederholung (localStorage), Liga in Supabase-Tabelle `spiele`, Keep-alive-Action alle 3 Tage
 - [x] V5 Feinschliff – Web-Audio-Sounds, Team-Modus ab 5 Spielern, 175+175 Wörter, 320 Pantomime-Begriffe, 110 Fragen
+- [x] Zweites Spiel **Mahalle Kralı** (05.12.) – Host wählt in der Lobby Aile Quiz oder Mahalle Kralı (`host:game`, `game.game`). Logik `web/js/rounds/mahalle.js` (eine Runde `mahalle` = ganzes Brettspiel), Daten `web/content/mahalle.json` (von `check-content` geprüft), Liga speichert `laenge='mahalle'` und zählt Siege getrennt. 30 simulierte Partien (2–6 Spieler) fehlerfrei; auf dem Fernseher noch nicht mit echten Handys gespielt.
 
 ### Konten und Zugänge
 - GitHub: privates Konto `emirc16-a11y`, Repo `emirc16-a11y/aile-show` (öffentlich, Pages per Actions). Im `gh` auf diesem Mac ist `cls-hq` aktiv: für dieses Repo `GH_TOKEN=$(gh auth token -u emirc16-a11y)` benutzen.
