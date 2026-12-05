@@ -1,0 +1,9 @@
+.DS_Store
+*.tmp
+node_modules/
+android-tv/.gradle/
+android-tv/build/
+android-tv/app/build/
+android-tv/local.properties
+android-tv/.idea/
+*.iml

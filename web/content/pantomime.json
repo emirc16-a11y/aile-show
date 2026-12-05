@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "p-0001",
+    "kategorie": "taetigkeit",
+    "de": "Zähne putzen",
+    "tr": "Diş fırçalamak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0002",
+    "kategorie": "taetigkeit",
+    "de": "Zwiebeln schneiden",
+    "tr": "Soğan doğramak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0003",
+    "kategorie": "taetigkeit",
+    "de": "Teig kneten",
+    "tr": "Hamur yoğurmak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0004",
+    "kategorie": "taetigkeit",
+    "de": "Çay einschenken",
+    "tr": "Çay koymak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0005",
+    "kategorie": "taetigkeit",
+    "de": "Haare föhnen",
+    "tr": "Saç kurutmak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0006",
+    "kategorie": "taetigkeit",
+    "de": "Auto waschen",
+    "tr": "Araba yıkamak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0007",
+    "kategorie": "taetigkeit",
+    "de": "Staubsaugen",
+    "tr": "Süpürge çekmek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0008",
+    "kategorie": "taetigkeit",
+    "de": "Bügeln",
+    "tr": "Ütü yapmak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0009",
+    "kategorie": "taetigkeit",
+    "de": "Fenster putzen",
+    "tr": "Cam silmek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0010",
+    "kategorie": "taetigkeit",
+    "de": "Geschirr spülen",
+    "tr": "Bulaşık yıkamak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0011",
+    "kategorie": "taetigkeit",
+    "de": "Rasieren",
+    "tr": "Tıraş olmak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0012",
+    "kategorie": "taetigkeit",
+    "de": "Duschen",
+    "tr": "Duş almak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0013",
+    "kategorie": "taetigkeit",
+    "de": "Selfie machen",
+    "tr": "Selfie çekmek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0014",
+    "kategorie": "taetigkeit",
+    "de": "Telefonieren",
+    "tr": "Telefonla konuşmak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0015",
+    "kategorie": "taetigkeit",
+    "de": "Kaugummi kauen",
+    "tr": "Sakız çiğnemek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0016",
+    "kategorie": "taetigkeit",
+    "de": "Schuhe binden",
+    "tr": "Ayakkabı bağcığı bağlamak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0017",
+    "kategorie": "taetigkeit",
+    "de": "Eis essen",
+    "tr": "Dondurma yemek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0018",
+    "kategorie": "taetigkeit",
+    "de": "Simit essen",
+    "tr": "Simit yemek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0019",
+    "kategorie": "taetigkeit",
+    "de": "Koffer packen",
+    "tr": "Bavul hazırlamak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0020",
+    "kategorie": "taetigkeit",
+    "de": "Gähnen",
+    "tr": "Esnemek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0021",
+    "kategorie": "taetigkeit",
+    "de": "Hände waschen",
+    "tr": "El yıkamak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0022",
+    "kategorie": "taetigkeit",
+    "de": "Nachricht tippen",
+    "tr": "Mesaj yazmak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0023",
+    "kategorie": "taetigkeit",
+    "de": "Blumen gießen",
+    "tr": "Çiçek sulamak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0024",
+    "kategorie": "taetigkeit",
+    "de": "Wäsche aufhängen",
+    "tr": "Çamaşır asmak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0025",
+    "kategorie": "taetigkeit",
+    "de": "Spaghetti essen",
+    "tr": "Spagetti yemek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0026",
+    "kategorie": "taetigkeit",
+    "de": "Treppe steigen",
+    "tr": "Merdiven çıkmak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0027",
+    "kategorie": "taetigkeit",
+    "de": "Geschenk auspacken",
+    "tr": "Hediye açmak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0028",
+    "kategorie": "taetigkeit",
+    "de": "Wecker ausschalten",
+    "tr": "Alarmı kapatmak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0029",
+    "kategorie": "taetigkeit",
+    "de": "Zeitung lesen",
+    "tr": "Gazete okumak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0030",
+    "kategorie": "taetigkeit",
+    "de": "Tür abschließen",
+    "tr": "Kapıyı kilitlemek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0031",
+    "kategorie": "taetigkeit",
+    "de": "Einparken",
+    "tr": "Park etmek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0032",
+    "kategorie": "taetigkeit",
+    "de": "Fernbedienung suchen",
+    "tr": "Kumandayı aramak",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0033",
+    "kategorie": "taetigkeit",
+    "de": "Teppich ausklopfen",
+    "tr": "Halı çırpmak",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0034",
+    "kategorie": "taetigkeit",
+    "de": "Vor dem Fernseher einschlafen",
+    "tr": "Televizyon karşısında uyuyakalmak",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0035",
+    "kategorie": "taetigkeit",
+    "de": "Niesen",
+    "tr": "Hapşırmak",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0036",
+    "kategorie": "taetigkeit",
+    "de": "Schnee schippen",
+    "tr": "Kar küremek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0037",
+    "kategorie": "taetigkeit",
+    "de": "Baby wickeln",
+    "tr": "Bebek bezi değiştirmek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0038",
+    "kategorie": "taetigkeit",
+    "de": "Türkischen Kaffee kochen",
+    "tr": "Türk kahvesi pişirmek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0039",
+    "kategorie": "taetigkeit",
+    "de": "Sonnenblumenkerne knacken",
+    "tr": "Çekirdek çitlemek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0040",
+    "kategorie": "taetigkeit",
+    "de": "Krawatte binden",
+    "tr": "Kravat bağlamak",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0041",
+    "kategorie": "taetigkeit",
+    "de": "Glühbirne wechseln",
+    "tr": "Ampul değiştirmek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0042",
+    "kategorie": "taetigkeit",
+    "de": "Pfannkuchen wenden",
+    "tr": "Krep çevirmek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0043",
+    "kategorie": "taetigkeit",
+    "de": "Ei aufschlagen",
+    "tr": "Yumurta kırmak",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0044",
+    "kategorie": "taetigkeit",
+    "de": "Kartoffeln schälen",
+    "tr": "Patates soymak",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0045",
+    "kategorie": "taetigkeit",
+    "de": "Bett machen",
+    "tr": "Yatak toplamak",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0046",
+    "kategorie": "taetigkeit",
+    "de": "Nagel einschlagen",
+    "tr": "Çivi çakmak",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0047",
+    "kategorie": "taetigkeit",
+    "de": "Fliege verscheuchen",
+    "tr": "Sinek kovalamak",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0048",
+    "kategorie": "taetigkeit",
+    "de": "Reifen wechseln",
+    "tr": "Lastik değiştirmek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0049",
+    "kategorie": "taetigkeit",
+    "de": "Grillen",
+    "tr": "Mangal yapmak",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0050",
+    "kategorie": "taetigkeit",
+    "de": "Wassermelone schneiden",
+    "tr": "Karpuz kesmek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0051",
+    "kategorie": "taetigkeit",
+    "de": "Hausschuhe anziehen",
+    "tr": "Terlik giymek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0052",
+    "kategorie": "taetigkeit",
+    "de": "Handy aufladen",
+    "tr": "Telefonu şarj etmek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0053",
+    "kategorie": "taetigkeit",
+    "de": "Rasen mähen",
+    "tr": "Çim biçmek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0054",
+    "kategorie": "taetigkeit",
+    "de": "Brot schneiden",
+    "tr": "Ekmek kesmek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0055",
+    "kategorie": "taetigkeit",
+    "de": "Weinblätter rollen",
+    "tr": "Sarma sarmak",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0056",
+    "kategorie": "taetigkeit",
+    "de": "Gardinen aufhängen",
+    "tr": "Perde takmak",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0057",
+    "kategorie": "taetigkeit",
+    "de": "Möbel aufbauen",
+    "tr": "Mobilya kurmak",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0058",
+    "kategorie": "taetigkeit",
+    "de": "Im Stau stehen",
+    "tr": "Trafikte kalmak",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0059",
+    "kategorie": "taetigkeit",
+    "de": "Hemd zuknöpfen",
+    "tr": "Düğme iliklemek",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0060",
+    "kategorie": "taetigkeit",
+    "de": "Kontaktlinsen einsetzen",
+    "tr": "Lens takmak",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0061",
+    "kategorie": "taetigkeit",
+    "de": "Zelt aufbauen",
+    "tr": "Çadır kurmak",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0062",
+    "kategorie": "taetigkeit",
+    "de": "Ofen anzünden",
+    "tr": "Soba yakmak",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0063",
+    "kategorie": "taetigkeit",
+    "de": "Zug verpassen",
+    "tr": "Treni kaçırmak",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0064",
+    "kategorie": "taetigkeit",
+    "de": "Mantı machen",
+    "tr": "Mantı yapmak",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0065",
+    "kategorie": "tier",
+    "de": "Hund",
+    "tr": "Köpek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0066",
+    "kategorie": "tier",
+    "de": "Katze",
+    "tr": "Kedi",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0067",
+    "kategorie": "tier",
+    "de": "Elefant",
+    "tr": "Fil",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0068",
+    "kategorie": "tier",
+    "de": "Affe",
+    "tr": "Maymun",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0069",
+    "kategorie": "tier",
+    "de": "Löwe",
+    "tr": "Aslan",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0070",
+    "kategorie": "tier",
+    "de": "Schlange",
+    "tr": "Yılan",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0071",
+    "kategorie": "tier",
+    "de": "Vogel",
+    "tr": "Kuş",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0072",
+    "kategorie": "tier",
+    "de": "Fisch",
+    "tr": "Balık",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0073",
+    "kategorie": "tier",
+    "de": "Hase",
+    "tr": "Tavşan",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0074",
+    "kategorie": "tier",
+    "de": "Pferd",
+    "tr": "At",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0075",
+    "kategorie": "tier",
+    "de": "Kuh",
+    "tr": "İnek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0076",
+    "kategorie": "tier",
+    "de": "Huhn",
+    "tr": "Tavuk",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0077",
+    "kategorie": "tier",
+    "de": "Frosch",
+    "tr": "Kurbağa",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0078",
+    "kategorie": "tier",
+    "de": "Känguru",
+    "tr": "Kanguru",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0079",
+    "kategorie": "tier",
+    "de": "Pinguin",
+    "tr": "Penguen",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0080",
+    "kategorie": "tier",
+    "de": "Giraffe",
+    "tr": "Zürafa",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0081",
+    "kategorie": "tier",
+    "de": "Bär",
+    "tr": "Ayı",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0082",
+    "kategorie": "tier",
+    "de": "Krokodil",
+    "tr": "Timsah",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0083",
+    "kategorie": "tier",
+    "de": "Schmetterling",
+    "tr": "Kelebek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0084",
+    "kategorie": "tier",
+    "de": "Ente",
+    "tr": "Ördek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0085",
+    "kategorie": "tier",
+    "de": "Schaf",
+    "tr": "Koyun",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0086",
+    "kategorie": "tier",
+    "de": "Maus",
+    "tr": "Fare",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0087",
+    "kategorie": "tier",
+    "de": "Hai",
+    "tr": "Köpekbalığı",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0088",
+    "kategorie": "tier",
+    "de": "Spinne",
+    "tr": "Örümcek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0089",
+    "kategorie": "tier",
+    "de": "Biene",
+    "tr": "Arı",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0090",
+    "kategorie": "tier",
+    "de": "Schildkröte",
+    "tr": "Kaplumbağa",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0091",
+    "kategorie": "tier",
+    "de": "Tiger",
+    "tr": "Kaplan",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0092",
+    "kategorie": "tier",
+    "de": "Esel",
+    "tr": "Eşek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0093",
+    "kategorie": "tier",
+    "de": "Gorilla",
+    "tr": "Goril",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0094",
+    "kategorie": "tier",
+    "de": "Krabbe",
+    "tr": "Yengeç",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0095",
+    "kategorie": "tier",
+    "de": "Eichhörnchen",
+    "tr": "Sincap",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0096",
+    "kategorie": "tier",
+    "de": "Kamel",
+    "tr": "Deve",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0097",
+    "kategorie": "tier",
+    "de": "Eule",
+    "tr": "Baykuş",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0098",
+    "kategorie": "tier",
+    "de": "Delfin",
+    "tr": "Yunus",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0099",
+    "kategorie": "tier",
+    "de": "Papagei",
+    "tr": "Papağan",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0100",
+    "kategorie": "tier",
+    "de": "Hahn",
+    "tr": "Horoz",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0101",
+    "kategorie": "tier",
+    "de": "Ziege",
+    "tr": "Keçi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0102",
+    "kategorie": "tier",
+    "de": "Igel",
+    "tr": "Kirpi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0103",
+    "kategorie": "tier",
+    "de": "Wolf",
+    "tr": "Kurt",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0104",
+    "kategorie": "tier",
+    "de": "Fledermaus",
+    "tr": "Yarasa",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0105",
+    "kategorie": "tier",
+    "de": "Krake",
+    "tr": "Ahtapot",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0106",
+    "kategorie": "tier",
+    "de": "Flamingo",
+    "tr": "Flamingo",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0107",
+    "kategorie": "tier",
+    "de": "Schnecke",
+    "tr": "Salyangoz",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0108",
+    "kategorie": "tier",
+    "de": "Specht",
+    "tr": "Ağaçkakan",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0109",
+    "kategorie": "tier",
+    "de": "Storch",
+    "tr": "Leylek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0110",
+    "kategorie": "tier",
+    "de": "Robbe",
+    "tr": "Fok",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0111",
+    "kategorie": "tier",
+    "de": "Nashorn",
+    "tr": "Gergedan",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0112",
+    "kategorie": "tier",
+    "de": "Adler",
+    "tr": "Kartal",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0113",
+    "kategorie": "tier",
+    "de": "Hirsch",
+    "tr": "Geyik",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0114",
+    "kategorie": "tier",
+    "de": "Pfau",
+    "tr": "Tavus kuşu",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0115",
+    "kategorie": "tier",
+    "de": "Mücke",
+    "tr": "Sivrisinek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0116",
+    "kategorie": "tier",
+    "de": "Wal",
+    "tr": "Balina",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0117",
+    "kategorie": "tier",
+    "de": "Ameise",
+    "tr": "Karınca",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0118",
+    "kategorie": "tier",
+    "de": "Truthahn",
+    "tr": "Hindi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0119",
+    "kategorie": "tier",
+    "de": "Zebra",
+    "tr": "Zebra",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0120",
+    "kategorie": "tier",
+    "de": "Faultier",
+    "tr": "Tembel hayvan",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0121",
+    "kategorie": "tier",
+    "de": "Chamäleon",
+    "tr": "Bukalemun",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0122",
+    "kategorie": "tier",
+    "de": "Qualle",
+    "tr": "Denizanası",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0123",
+    "kategorie": "tier",
+    "de": "Seepferdchen",
+    "tr": "Denizatı",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0124",
+    "kategorie": "tier",
+    "de": "Biber",
+    "tr": "Kunduz",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0125",
+    "kategorie": "tier",
+    "de": "Strauß",
+    "tr": "Devekuşu",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0126",
+    "kategorie": "tier",
+    "de": "Koala",
+    "tr": "Koala",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0127",
+    "kategorie": "tier",
+    "de": "Waschbär",
+    "tr": "Rakun",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0128",
+    "kategorie": "tier",
+    "de": "Skorpion",
+    "tr": "Akrep",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0129",
+    "kategorie": "beruf",
+    "de": "Arzt",
+    "tr": "Doktor",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0130",
+    "kategorie": "beruf",
+    "de": "Friseur",
+    "tr": "Kuaför",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0131",
+    "kategorie": "beruf",
+    "de": "Koch",
+    "tr": "Aşçı",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0132",
+    "kategorie": "beruf",
+    "de": "Polizist",
+    "tr": "Polis",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0133",
+    "kategorie": "beruf",
+    "de": "Feuerwehrmann",
+    "tr": "İtfaiyeci",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0134",
+    "kategorie": "beruf",
+    "de": "Lehrer",
+    "tr": "Öğretmen",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0135",
+    "kategorie": "beruf",
+    "de": "Pilot",
+    "tr": "Pilot",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0136",
+    "kategorie": "beruf",
+    "de": "Fotograf",
+    "tr": "Fotoğrafçı",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0137",
+    "kategorie": "beruf",
+    "de": "Zahnarzt",
+    "tr": "Diş hekimi",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0138",
+    "kategorie": "beruf",
+    "de": "Bäcker",
+    "tr": "Fırıncı",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0139",
+    "kategorie": "beruf",
+    "de": "Maler",
+    "tr": "Boyacı",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0140",
+    "kategorie": "beruf",
+    "de": "Taxifahrer",
+    "tr": "Taksici",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0141",
+    "kategorie": "beruf",
+    "de": "Busfahrer",
+    "tr": "Otobüs şoförü",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0142",
+    "kategorie": "beruf",
+    "de": "Kellner",
+    "tr": "Garson",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0143",
+    "kategorie": "beruf",
+    "de": "Postbote",
+    "tr": "Postacı",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0144",
+    "kategorie": "beruf",
+    "de": "Bauarbeiter",
+    "tr": "İnşaat işçisi",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0145",
+    "kategorie": "beruf",
+    "de": "Sänger",
+    "tr": "Şarkıcı",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0146",
+    "kategorie": "beruf",
+    "de": "Tänzer",
+    "tr": "Dansçı",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0147",
+    "kategorie": "beruf",
+    "de": "Gärtner",
+    "tr": "Bahçıvan",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0148",
+    "kategorie": "beruf",
+    "de": "Schneider",
+    "tr": "Terzi",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0149",
+    "kategorie": "beruf",
+    "de": "Mechaniker",
+    "tr": "Tamirci",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0150",
+    "kategorie": "beruf",
+    "de": "Kassierer",
+    "tr": "Kasiyer",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0151",
+    "kategorie": "beruf",
+    "de": "Zauberer",
+    "tr": "Sihirbaz",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0152",
+    "kategorie": "beruf",
+    "de": "Clown",
+    "tr": "Palyaço",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0153",
+    "kategorie": "beruf",
+    "de": "Bauer",
+    "tr": "Çiftçi",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0154",
+    "kategorie": "beruf",
+    "de": "Astronaut",
+    "tr": "Astronot",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0155",
+    "kategorie": "beruf",
+    "de": "Krankenpfleger",
+    "tr": "Hemşire",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0156",
+    "kategorie": "beruf",
+    "de": "Fischer",
+    "tr": "Balıkçı",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0157",
+    "kategorie": "beruf",
+    "de": "Schiedsrichter",
+    "tr": "Hakem",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0158",
+    "kategorie": "beruf",
+    "de": "Detektiv",
+    "tr": "Dedektif",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0159",
+    "kategorie": "beruf",
+    "de": "Dirigent",
+    "tr": "Orkestra şefi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0160",
+    "kategorie": "beruf",
+    "de": "Dönerverkäufer",
+    "tr": "Dönerci",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0161",
+    "kategorie": "beruf",
+    "de": "Simitverkäufer",
+    "tr": "Simitçi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0162",
+    "kategorie": "beruf",
+    "de": "Metzger",
+    "tr": "Kasap",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0163",
+    "kategorie": "beruf",
+    "de": "Elektriker",
+    "tr": "Elektrikçi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0164",
+    "kategorie": "beruf",
+    "de": "Klempner",
+    "tr": "Tesisatçı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0165",
+    "kategorie": "beruf",
+    "de": "Bibliothekar",
+    "tr": "Kütüphaneci",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0166",
+    "kategorie": "beruf",
+    "de": "Pianist",
+    "tr": "Piyanist",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0167",
+    "kategorie": "beruf",
+    "de": "Rettungsschwimmer",
+    "tr": "Cankurtaran",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0168",
+    "kategorie": "beruf",
+    "de": "Kapitän",
+    "tr": "Kaptan",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0169",
+    "kategorie": "beruf",
+    "de": "Müllmann",
+    "tr": "Çöpçü",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0170",
+    "kategorie": "beruf",
+    "de": "Maurer",
+    "tr": "Duvar ustası",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0171",
+    "kategorie": "beruf",
+    "de": "Schuhputzer",
+    "tr": "Ayakkabı boyacısı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0172",
+    "kategorie": "beruf",
+    "de": "Flugbegleiter",
+    "tr": "Kabin memuru",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0173",
+    "kategorie": "beruf",
+    "de": "Tischler",
+    "tr": "Marangoz",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0174",
+    "kategorie": "beruf",
+    "de": "Reporter",
+    "tr": "Muhabir",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0175",
+    "kategorie": "beruf",
+    "de": "Bodyguard",
+    "tr": "Koruma",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0176",
+    "kategorie": "beruf",
+    "de": "Hausmeister",
+    "tr": "Kapıcı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0177",
+    "kategorie": "beruf",
+    "de": "Chirurg",
+    "tr": "Cerrah",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0178",
+    "kategorie": "beruf",
+    "de": "Eisverkäufer",
+    "tr": "Dondurmacı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0179",
+    "kategorie": "beruf",
+    "de": "Wissenschaftler",
+    "tr": "Bilim insanı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0180",
+    "kategorie": "beruf",
+    "de": "Jongleur",
+    "tr": "Jonglör",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0181",
+    "kategorie": "beruf",
+    "de": "Programmierer",
+    "tr": "Yazılımcı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0182",
+    "kategorie": "beruf",
+    "de": "Babysitter",
+    "tr": "Bebek bakıcısı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0183",
+    "kategorie": "beruf",
+    "de": "Optiker",
+    "tr": "Gözlükçü",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0184",
+    "kategorie": "beruf",
+    "de": "Schornsteinfeger",
+    "tr": "Baca temizleyicisi",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0185",
+    "kategorie": "beruf",
+    "de": "Imker",
+    "tr": "Arıcı",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0186",
+    "kategorie": "beruf",
+    "de": "Archäologe",
+    "tr": "Arkeolog",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0187",
+    "kategorie": "beruf",
+    "de": "Dolmetscher",
+    "tr": "Tercüman",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0188",
+    "kategorie": "beruf",
+    "de": "Bildhauer",
+    "tr": "Heykeltıraş",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0189",
+    "kategorie": "beruf",
+    "de": "Juwelier",
+    "tr": "Kuyumcu",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0190",
+    "kategorie": "beruf",
+    "de": "Schmied",
+    "tr": "Demirci",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0191",
+    "kategorie": "beruf",
+    "de": "Uhrmacher",
+    "tr": "Saatçi",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0192",
+    "kategorie": "beruf",
+    "de": "Wettermoderator",
+    "tr": "Hava durumu sunucusu",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0193",
+    "kategorie": "sport",
+    "de": "Fußball",
+    "tr": "Futbol",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0194",
+    "kategorie": "sport",
+    "de": "Basketball",
+    "tr": "Basketbol",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0195",
+    "kategorie": "sport",
+    "de": "Schwimmen",
+    "tr": "Yüzme",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0196",
+    "kategorie": "sport",
+    "de": "Tennis",
+    "tr": "Tenis",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0197",
+    "kategorie": "sport",
+    "de": "Boxen",
+    "tr": "Boks",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0198",
+    "kategorie": "sport",
+    "de": "Radfahren",
+    "tr": "Bisiklet",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0199",
+    "kategorie": "sport",
+    "de": "Skifahren",
+    "tr": "Kayak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0200",
+    "kategorie": "sport",
+    "de": "Volleyball",
+    "tr": "Voleybol",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0201",
+    "kategorie": "sport",
+    "de": "Golf",
+    "tr": "Golf",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0202",
+    "kategorie": "sport",
+    "de": "Tischtennis",
+    "tr": "Masa tenisi",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0203",
+    "kategorie": "sport",
+    "de": "Joggen",
+    "tr": "Koşu",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0204",
+    "kategorie": "sport",
+    "de": "Gewichtheben",
+    "tr": "Halter",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0205",
+    "kategorie": "sport",
+    "de": "Bowling",
+    "tr": "Bowling",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0206",
+    "kategorie": "sport",
+    "de": "Seilspringen",
+    "tr": "İp atlama",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0207",
+    "kategorie": "sport",
+    "de": "Yoga",
+    "tr": "Yoga",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0208",
+    "kategorie": "sport",
+    "de": "Karate",
+    "tr": "Karate",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0209",
+    "kategorie": "sport",
+    "de": "Reiten",
+    "tr": "Binicilik",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0210",
+    "kategorie": "sport",
+    "de": "Surfen",
+    "tr": "Sörf",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0211",
+    "kategorie": "sport",
+    "de": "Hula-Hoop",
+    "tr": "Hulahop",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0212",
+    "kategorie": "sport",
+    "de": "Liegestütze",
+    "tr": "Şınav",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0213",
+    "kategorie": "sport",
+    "de": "Klettern",
+    "tr": "Tırmanış",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0214",
+    "kategorie": "sport",
+    "de": "Darts",
+    "tr": "Dart",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0215",
+    "kategorie": "sport",
+    "de": "Bogenschießen",
+    "tr": "Okçuluk",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0216",
+    "kategorie": "sport",
+    "de": "Ringen",
+    "tr": "Güreş",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0217",
+    "kategorie": "sport",
+    "de": "Handball",
+    "tr": "Hentbol",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0218",
+    "kategorie": "sport",
+    "de": "Eislaufen",
+    "tr": "Buz pateni",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0219",
+    "kategorie": "sport",
+    "de": "Billard",
+    "tr": "Bilardo",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0220",
+    "kategorie": "sport",
+    "de": "Rudern",
+    "tr": "Kürek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0221",
+    "kategorie": "sport",
+    "de": "Tauziehen",
+    "tr": "Halat çekme",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0222",
+    "kategorie": "sport",
+    "de": "Sit-ups",
+    "tr": "Mekik",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0223",
+    "kategorie": "sport",
+    "de": "Fechten",
+    "tr": "Eskrim",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0224",
+    "kategorie": "sport",
+    "de": "Judo",
+    "tr": "Judo",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0225",
+    "kategorie": "sport",
+    "de": "Kanufahren",
+    "tr": "Kano",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0226",
+    "kategorie": "sport",
+    "de": "Skateboard fahren",
+    "tr": "Kaykay",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0227",
+    "kategorie": "sport",
+    "de": "Snowboarden",
+    "tr": "Snowboard",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0228",
+    "kategorie": "sport",
+    "de": "Rollschuhlaufen",
+    "tr": "Tekerlekli paten",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0229",
+    "kategorie": "sport",
+    "de": "Wasserball",
+    "tr": "Sutopu",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0230",
+    "kategorie": "sport",
+    "de": "Baseball",
+    "tr": "Beyzbol",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0231",
+    "kategorie": "sport",
+    "de": "Badminton",
+    "tr": "Badminton",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0232",
+    "kategorie": "sport",
+    "de": "Hochsprung",
+    "tr": "Yüksek atlama",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0233",
+    "kategorie": "sport",
+    "de": "Weitsprung",
+    "tr": "Uzun atlama",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0234",
+    "kategorie": "sport",
+    "de": "Tauchen",
+    "tr": "Dalış",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0235",
+    "kategorie": "sport",
+    "de": "Speerwurf",
+    "tr": "Cirit atma",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0236",
+    "kategorie": "sport",
+    "de": "Kugelstoßen",
+    "tr": "Gülle atma",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0237",
+    "kategorie": "sport",
+    "de": "Hürdenlauf",
+    "tr": "Engelli koşu",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0238",
+    "kategorie": "sport",
+    "de": "Turnen",
+    "tr": "Jimnastik",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0239",
+    "kategorie": "sport",
+    "de": "Rugby",
+    "tr": "Ragbi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0240",
+    "kategorie": "sport",
+    "de": "Eishockey",
+    "tr": "Buz hokeyi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0241",
+    "kategorie": "sport",
+    "de": "Fallschirmspringen",
+    "tr": "Paraşütle atlama",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0242",
+    "kategorie": "sport",
+    "de": "Breakdance",
+    "tr": "Break dans",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0243",
+    "kategorie": "sport",
+    "de": "Sumo",
+    "tr": "Sumo",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0244",
+    "kategorie": "sport",
+    "de": "Bungee-Jumping",
+    "tr": "Bungee jumping",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0245",
+    "kategorie": "sport",
+    "de": "Ballett",
+    "tr": "Bale",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0246",
+    "kategorie": "sport",
+    "de": "Armdrücken",
+    "tr": "Bilek güreşi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0247",
+    "kategorie": "sport",
+    "de": "Stabhochsprung",
+    "tr": "Sırıkla atlama",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0248",
+    "kategorie": "sport",
+    "de": "Curling",
+    "tr": "Curling",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0249",
+    "kategorie": "sport",
+    "de": "Sackhüpfen",
+    "tr": "Çuval yarışı",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0250",
+    "kategorie": "sport",
+    "de": "Hammerwerfen",
+    "tr": "Çekiç atma",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0251",
+    "kategorie": "sport",
+    "de": "Diskuswerfen",
+    "tr": "Disk atma",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0252",
+    "kategorie": "sport",
+    "de": "Rodeln",
+    "tr": "Kızak",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0253",
+    "kategorie": "sport",
+    "de": "Triathlon",
+    "tr": "Triatlon",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0254",
+    "kategorie": "sport",
+    "de": "Biathlon",
+    "tr": "Biatlon",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0255",
+    "kategorie": "sport",
+    "de": "Trampolinspringen",
+    "tr": "Trambolin",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0256",
+    "kategorie": "sport",
+    "de": "Tai-Chi",
+    "tr": "Tai chi",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0257",
+    "kategorie": "gegenstand",
+    "de": "Regenschirm",
+    "tr": "Şemsiye",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0258",
+    "kategorie": "gegenstand",
+    "de": "Brille",
+    "tr": "Gözlük",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0259",
+    "kategorie": "gegenstand",
+    "de": "Schere",
+    "tr": "Makas",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0260",
+    "kategorie": "gegenstand",
+    "de": "Gitarre",
+    "tr": "Gitar",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0261",
+    "kategorie": "gegenstand",
+    "de": "Armbanduhr",
+    "tr": "Kol saati",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0262",
+    "kategorie": "gegenstand",
+    "de": "Kissen",
+    "tr": "Yastık",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0263",
+    "kategorie": "gegenstand",
+    "de": "Taschenlampe",
+    "tr": "El feneri",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0264",
+    "kategorie": "gegenstand",
+    "de": "Kerze",
+    "tr": "Mum",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0265",
+    "kategorie": "gegenstand",
+    "de": "Luftballon",
+    "tr": "Balon",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0266",
+    "kategorie": "gegenstand",
+    "de": "Stuhl",
+    "tr": "Sandalye",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0267",
+    "kategorie": "gegenstand",
+    "de": "Trompete",
+    "tr": "Trompet",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0268",
+    "kategorie": "gegenstand",
+    "de": "Löffel",
+    "tr": "Kaşık",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0269",
+    "kategorie": "gegenstand",
+    "de": "Kühlschrank",
+    "tr": "Buzdolabı",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0270",
+    "kategorie": "gegenstand",
+    "de": "Rucksack",
+    "tr": "Sırt çantası",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0271",
+    "kategorie": "gegenstand",
+    "de": "Buch",
+    "tr": "Kitap",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0272",
+    "kategorie": "gegenstand",
+    "de": "Spiegel",
+    "tr": "Ayna",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0273",
+    "kategorie": "gegenstand",
+    "de": "Trommel",
+    "tr": "Davul",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0274",
+    "kategorie": "gegenstand",
+    "de": "Geige",
+    "tr": "Keman",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0275",
+    "kategorie": "gegenstand",
+    "de": "Hut",
+    "tr": "Şapka",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0276",
+    "kategorie": "gegenstand",
+    "de": "Handschuhe",
+    "tr": "Eldiven",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0277",
+    "kategorie": "gegenstand",
+    "de": "Kopfhörer",
+    "tr": "Kulaklık",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0278",
+    "kategorie": "gegenstand",
+    "de": "Fernglas",
+    "tr": "Dürbün",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0279",
+    "kategorie": "gegenstand",
+    "de": "Kamm",
+    "tr": "Tarak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0280",
+    "kategorie": "gegenstand",
+    "de": "Pfanne",
+    "tr": "Tava",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0281",
+    "kategorie": "gegenstand",
+    "de": "Laptop",
+    "tr": "Dizüstü bilgisayar",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0282",
+    "kategorie": "gegenstand",
+    "de": "Schaukel",
+    "tr": "Salıncak",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0283",
+    "kategorie": "gegenstand",
+    "de": "Drachen",
+    "tr": "Uçurtma",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0284",
+    "kategorie": "gegenstand",
+    "de": "Socken",
+    "tr": "Çorap",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0285",
+    "kategorie": "gegenstand",
+    "de": "Sofa",
+    "tr": "Kanepe",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0286",
+    "kategorie": "gegenstand",
+    "de": "Jo-Jo",
+    "tr": "Yoyo",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "p-0287",
+    "kategorie": "gegenstand",
+    "de": "Nudelholz",
+    "tr": "Oklava",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0288",
+    "kategorie": "gegenstand",
+    "de": "Backgammon",
+    "tr": "Tavla",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0289",
+    "kategorie": "gegenstand",
+    "de": "Mikrofon",
+    "tr": "Mikrofon",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0290",
+    "kategorie": "gegenstand",
+    "de": "Lupe",
+    "tr": "Büyüteç",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0291",
+    "kategorie": "gegenstand",
+    "de": "Zange",
+    "tr": "Pense",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0292",
+    "kategorie": "gegenstand",
+    "de": "Bohrmaschine",
+    "tr": "Matkap",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0293",
+    "kategorie": "gegenstand",
+    "de": "Thermometer",
+    "tr": "Termometre",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0294",
+    "kategorie": "gegenstand",
+    "de": "Spritze",
+    "tr": "Şırınga",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0295",
+    "kategorie": "gegenstand",
+    "de": "Schraubenzieher",
+    "tr": "Tornavida",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0296",
+    "kategorie": "gegenstand",
+    "de": "Säge",
+    "tr": "Testere",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0297",
+    "kategorie": "gegenstand",
+    "de": "Streichholz",
+    "tr": "Kibrit",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0298",
+    "kategorie": "gegenstand",
+    "de": "Zahnstocher",
+    "tr": "Kürdan",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0299",
+    "kategorie": "gegenstand",
+    "de": "Pflaster",
+    "tr": "Yara bandı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0300",
+    "kategorie": "gegenstand",
+    "de": "Toaster",
+    "tr": "Ekmek kızartma makinesi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0301",
+    "kategorie": "gegenstand",
+    "de": "Kleiderbügel",
+    "tr": "Elbise askısı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0302",
+    "kategorie": "gegenstand",
+    "de": "Kinderwagen",
+    "tr": "Bebek arabası",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0303",
+    "kategorie": "gegenstand",
+    "de": "Waschmaschine",
+    "tr": "Çamaşır makinesi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0304",
+    "kategorie": "gegenstand",
+    "de": "Tablett",
+    "tr": "Tepsi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0305",
+    "kategorie": "gegenstand",
+    "de": "Eimer",
+    "tr": "Kova",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0306",
+    "kategorie": "gegenstand",
+    "de": "Gummistiefel",
+    "tr": "Çizme",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0307",
+    "kategorie": "gegenstand",
+    "de": "Krone",
+    "tr": "Taç",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0308",
+    "kategorie": "gegenstand",
+    "de": "Fahrstuhl",
+    "tr": "Asansör",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0309",
+    "kategorie": "gegenstand",
+    "de": "Taschenrechner",
+    "tr": "Hesap makinesi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0310",
+    "kategorie": "gegenstand",
+    "de": "Ventilator",
+    "tr": "Vantilatör",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "p-0311",
+    "kategorie": "gegenstand",
+    "de": "Sicherheitsnadel",
+    "tr": "Çengelli iğne",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0312",
+    "kategorie": "gegenstand",
+    "de": "Briefmarke",
+    "tr": "Pul",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0313",
+    "kategorie": "gegenstand",
+    "de": "Kompass",
+    "tr": "Pusula",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0314",
+    "kategorie": "gegenstand",
+    "de": "Sanduhr",
+    "tr": "Kum saati",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0315",
+    "kategorie": "gegenstand",
+    "de": "Bilderrahmen",
+    "tr": "Resim çerçevesi",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0316",
+    "kategorie": "gegenstand",
+    "de": "Klimaanlage",
+    "tr": "Klima",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0317",
+    "kategorie": "gegenstand",
+    "de": "Nagelknipser",
+    "tr": "Tırnak makası",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0318",
+    "kategorie": "gegenstand",
+    "de": "Kreisel",
+    "tr": "Topaç",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0319",
+    "kategorie": "gegenstand",
+    "de": "Steckdose",
+    "tr": "Priz",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "p-0320",
+    "kategorie": "gegenstand",
+    "de": "Dosenöffner",
+    "tr": "Konserve açacağı",
+    "schwierigkeit": 3
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "tr-0001",
+    "antwort": "elma",
+    "umschreibung": "Newton'un kafasına düştüğü anlatılan, kırmızı ya da yeşil renkli yuvarlak meyve",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0002",
+    "antwort": "kedi",
+    "umschreibung": "Miyavlayan, fare kovalayan, tüylü ve bıyıklı evcil hayvan",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0003",
+    "antwort": "okul",
+    "umschreibung": "Öğrencilerin her sabah ders görmek için gittiği, sınıfları olan bina",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0004",
+    "antwort": "kapı",
+    "umschreibung": "Bir odaya ya da eve girmek için açıp kapattığımız, kolu olan şey",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0005",
+    "antwort": "ayna",
+    "umschreibung": "Sabah saçını tararken kendini gördüğün, görüntüyü yansıtan cam",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0006",
+    "antwort": "inek",
+    "umschreibung": "Bize süt veren, 'möö' diye ses çıkaran, çiftlikte yaşayan hayvan",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0007",
+    "antwort": "ağaç",
+    "umschreibung": "Gövdesi, dalları ve yaprakları olan, ormanda binlercesi bulunan büyük bitki",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0008",
+    "antwort": "saat",
+    "umschreibung": "Duvarda asılı ya da kolda takılı duran, zamanı gösteren alet",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0009",
+    "antwort": "uçak",
+    "umschreibung": "Tatile Türkiye'ye giderken havalimanından bindiğimiz, kanatlı ve motorlu taşıt",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0010",
+    "antwort": "deve",
+    "umschreibung": "Çölde yaşayan, sırtında hörgücü olan, uzun boyunlu ve uzun bacaklı hayvan",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0011",
+    "antwort": "tava",
+    "umschreibung": "Yumurta kızartmak için ocağa konan, saplı ve yayvan mutfak kabı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0012",
+    "antwort": "tost",
+    "umschreibung": "İki dilim ekmeğin arasına kaşar koyup makinede bastırarak yapılan atıştırmalık",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0013",
+    "antwort": "kale",
+    "umschreibung": "Futbolda topu sokmaya çalıştığımız direkli alan; eskiden surlarla çevrili savunma yapısı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0014",
+    "antwort": "üzüm",
+    "umschreibung": "Bağda salkım halinde yetişen, kurusu ve pekmezi yapılan küçük taneli meyve",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0015",
+    "antwort": "halı",
+    "umschreibung": "Yere serilen, desenli, Türkiye'de elle de dokunan kalın ve havlı yer örtüsü",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0016",
+    "antwort": "nane",
+    "umschreibung": "Yaprakları kurutulup mercimek çorbasına serpilen, serinletici kokulu yeşil bitki",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0017",
+    "antwort": "keçi",
+    "umschreibung": "Dağlarda kayalara tırmanmayı seven, sakallı ve boynuzlu çiftlik hayvanı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0018",
+    "antwort": "vazo",
+    "umschreibung": "İçine su koyup çiçekleri yerleştirdiğimiz, masayı süsleyen kap",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0019",
+    "antwort": "iğne",
+    "umschreibung": "Dikiş dikerken ipliği deliğinden geçirdiğimiz, ucu sivri ince metal",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0020",
+    "antwort": "lale",
+    "umschreibung": "İlkbaharda açan, Hollanda ile de bilinen, İstanbul'un simgesi sayılan çiçek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0021",
+    "antwort": "ayva",
+    "umschreibung": "Sarı renkli, tüylü kabuklu, tatlısı fırında yapılıp kaymakla yenen sonbahar meyvesi",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0022",
+    "antwort": "pide",
+    "umschreibung": "Karadeniz usulü, kayık şeklinde açılan, kıymalı ya da kaşarlı fırın yemeği",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0023",
+    "antwort": "soba",
+    "umschreibung": "Eskiden evleri ısıtmak için odun ya da kömür yakılan, borulu ısıtıcı",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0024",
+    "antwort": "ipek",
+    "umschreibung": "Bir böceğin kozasından elde edilen, parlak ve çok yumuşak değerli kumaş",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0025",
+    "antwort": "judo",
+    "umschreibung": "Japon kökenli, rakibi yere atmaya dayanan, beyaz kıyafetle yapılan dövüş sporu",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0026",
+    "antwort": "simit",
+    "umschreibung": "Üstü susamlı, halka şeklinde, çayın yanında yenen fırın ürünü",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0027",
+    "antwort": "ekmek",
+    "umschreibung": "Fırından her gün taze alınan, her yemeğin yanında yenen temel gıda",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0028",
+    "antwort": "ayran",
+    "umschreibung": "Yoğurt, su ve tuzla yapılan, köpüklü ve serinletici içecek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0029",
+    "antwort": "köfte",
+    "umschreibung": "Kıymaya şekil verilip ızgarada pişirilen et yemeği; İnegöl'ünkü çok meşhurdur",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0030",
+    "antwort": "kiraz",
+    "umschreibung": "Yazın yetişen, tatlı, koyu kırmızı küçük meyve; çocuklar kulağına küpe gibi takar",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0031",
+    "antwort": "aslan",
+    "umschreibung": "Yelesiyle bilinen, hayvanlar âleminin kralı sayılan büyük kedi",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0032",
+    "antwort": "balık",
+    "umschreibung": "Suda yaşayan, solungaçlarıyla nefes alan, pullu ve yüzgeçli hayvan",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0033",
+    "antwort": "kitap",
+    "umschreibung": "Sayfalardan oluşan, kütüphaneden ödünç alıp okuduğumuz şey",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0034",
+    "antwort": "polis",
+    "umschreibung": "Trafiği düzenleyen, hırsızları yakalayan, üniformalı güvenlik görevlisi",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0035",
+    "antwort": "havuç",
+    "umschreibung": "Turuncu renkli, toprak altında yetişen, tavşanların çok sevdiği sebze",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0036",
+    "antwort": "tilki",
+    "umschreibung": "Kızıl tüylü, gür kuyruklu, masallarda kurnaz diye bilinen hayvan",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0037",
+    "antwort": "horoz",
+    "umschreibung": "Sabahları ötüp herkesi uyandıran, ibikli erkek kümes hayvanı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0038",
+    "antwort": "ördek",
+    "umschreibung": "Gölde yüzen, 'vak vak' diye ses çıkaran, yassı gagalı kuş",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0039",
+    "antwort": "bulut",
+    "umschreibung": "Gökyüzünde süzülen, yağmur getiren beyaz ya da gri su buharı kümesi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0040",
+    "antwort": "biber",
+    "umschreibung": "Sivrisi, dolmalığı ve kapyası olan, bazen çok acı çıkan sebze",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0041",
+    "antwort": "düğme",
+    "umschreibung": "Gömleği kapatmak için iliğe geçirilen küçük yuvarlak parça",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0042",
+    "antwort": "vapur",
+    "umschreibung": "İstanbul'da iki yaka arasında yolcu taşıyan, peşinden martıların uçtuğu deniz taşıtı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0043",
+    "antwort": "kayak",
+    "umschreibung": "Ayaklara takılan iki uzun tahta ve sopalarla karlı dağdan inilen kış sporu",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0044",
+    "antwort": "tenis",
+    "umschreibung": "Raketle sarı topun filenin üstünden karşıya vurulduğu, kortta oynanan spor",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0045",
+    "antwort": "lokum",
+    "umschreibung": "Güllü ya da fıstıklı, pudra şekerine bulanmış, küp şeklinde yumuşak Türk tatlısı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0046",
+    "antwort": "hamam",
+    "umschreibung": "Kurnaları ve göbek taşı olan, kese yapılan geleneksel yıkanma yeri",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0047",
+    "antwort": "kekik",
+    "umschreibung": "Dağlarda yetişen, pizzaya ve ızgara ete serpilen kokulu baharat otu",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0048",
+    "antwort": "kilim",
+    "umschreibung": "Havsız, iki yüzü de kullanılabilen, renkli desenli el dokuması yer yaygısı",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0049",
+    "antwort": "keman",
+    "umschreibung": "Çeneye dayanıp yayla çalınan, dört telli, ahşap müzik aleti",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0050",
+    "antwort": "tulum",
+    "umschreibung": "Karadeniz'de çalınan, hayvan derisinden yapılmış, havayla ses veren nefesli çalgı",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0051",
+    "antwort": "peynir",
+    "umschreibung": "Sütten mayalanarak yapılan, beyazı da kaşarı da olan kahvaltılık",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0052",
+    "antwort": "zeytin",
+    "umschreibung": "Siyahı ve yeşili olan, kahvaltıda yenen, yağı da çıkarılan küçük meyve",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0053",
+    "antwort": "karpuz",
+    "umschreibung": "Yazın yenen, dışı yeşil içi kırmızı, çekirdekli kocaman meyve",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0054",
+    "antwort": "maymun",
+    "umschreibung": "Ağaçtan ağaca atlayan, muz seven, insana çok benzeyen hayvan",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0055",
+    "antwort": "zürafa",
+    "umschreibung": "Afrika'da yaşayan, çok uzun boynuyla yüksek ağaçların yapraklarını yiyen hayvan",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0056",
+    "antwort": "tavşan",
+    "umschreibung": "Uzun kulaklı, havuç seven, zıplayarak ilerleyen sevimli hayvan",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0057",
+    "antwort": "futbol",
+    "umschreibung": "On birer kişilik iki takımın topu ayakla rakip kaleye atmaya çalıştığı spor",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0058",
+    "antwort": "doktor",
+    "umschreibung": "Hastaneye gittiğimizde bizi muayene edip ilaç yazan kişi",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0059",
+    "antwort": "yastık",
+    "umschreibung": "Uyurken başımızı koyduğumuz, içi yumuşak dolgulu şey",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0060",
+    "antwort": "bayram",
+    "umschreibung": "Çocukların büyüklerin elini öpüp şeker topladığı, akrabaların ziyaret edildiği özel gün",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0061",
+    "antwort": "kaplan",
+    "umschreibung": "Turuncu üstüne siyah çizgili, Asya'da yaşayan büyük yırtıcı kedi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0062",
+    "antwort": "kartal",
+    "umschreibung": "Keskin gözlü, güçlü pençeli, Beşiktaş'ın da simgesi olan büyük yırtıcı kuş",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0063",
+    "antwort": "berber",
+    "umschreibung": "Erkeklerin saçını kesen, sakal tıraşı yapan mahalle dükkânının ustası",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0064",
+    "antwort": "garson",
+    "umschreibung": "Lokantada siparişi alıp yemeği masaya getiren çalışan",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0065",
+    "antwort": "yorgan",
+    "umschreibung": "Yatakta üstümüze örttüğümüz, içi pamuk ya da yün dolu kalın örtü",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0066",
+    "antwort": "otoban",
+    "umschreibung": "Almanya'da bazı kesimlerinde hız sınırı bile olmayan, çok şeritli şehirlerarası yol",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0067",
+    "antwort": "gazete",
+    "umschreibung": "Her sabah basılan, günün haberlerini yazan, büfeden alınan kâğıt yayın",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0068",
+    "antwort": "fincan",
+    "umschreibung": "Türk kahvesinin içildiği, tabağıyla servis edilen kulplu küçük kap",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0069",
+    "antwort": "ananas",
+    "umschreibung": "Dışı pullu ve sert, tepesi yaprak demetli, sarı etli tropikal meyve",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0070",
+    "antwort": "kumsal",
+    "umschreibung": "Deniz kenarında havlu serip güneşlendiğimiz, kale yapıp oynadığımız yer",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0071",
+    "antwort": "şelale",
+    "umschreibung": "Yüksek bir kayalıktan aşağı dökülen su; Manavgat'taki çok ünlüdür",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0072",
+    "antwort": "bulgur",
+    "umschreibung": "Haşlanıp kurutulmuş buğdaydan elde edilen, kısırı ve pilavı yapılan tahıl",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0073",
+    "antwort": "pirinç",
+    "umschreibung": "Uzak Doğu'da çokça yetiştirilen, sushisi ve pilavı yapılan beyaz taneli tahıl",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0074",
+    "antwort": "tandır",
+    "umschreibung": "Yere gömülü toprak fırın; içinde ekmek ve kuzu eti pişirilir",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0075",
+    "antwort": "kaymak",
+    "umschreibung": "Sütün kaynatılıp soğutulmasıyla üstte toplanan, balla yenen yoğun tabaka",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0076",
+    "antwort": "domates",
+    "umschreibung": "Kırmızı, sulu, salataya ve menemene konan, aslında meyve sayılan sebze",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0077",
+    "antwort": "patates",
+    "umschreibung": "Toprak altında yetişen, kızartması çocukların en sevdiği yumru sebze",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0078",
+    "antwort": "baklava",
+    "umschreibung": "İnce yufka katları arasına fıstık konup şerbetlenen meşhur bayram tatlısı",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0079",
+    "antwort": "şemsiye",
+    "umschreibung": "Yağmur yağınca açıp altında ıslanmadığımız, katlanabilen şey",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0080",
+    "antwort": "telefon",
+    "umschreibung": "Uzaktaki biriyle konuşmaya yarayan, artık herkesin cebinde olan cihaz",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0081",
+    "antwort": "karınca",
+    "umschreibung": "Çok çalışkan bilinen, sıra halinde yürüyüp yiyecek taşıyan küçük böcek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0082",
+    "antwort": "kelebek",
+    "umschreibung": "Tırtıldan dönüşen, renkli kanatlarıyla çiçekten çiçeğe uçan böcek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0083",
+    "antwort": "penguen",
+    "umschreibung": "Kutuplarda yaşayan, uçamayan ama çok iyi yüzen siyah beyaz kuş",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0084",
+    "antwort": "süpürge",
+    "umschreibung": "Evdeki tozları çeken, elektrikli ya da saplı temizlik aleti",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0085",
+    "antwort": "gökyüzü",
+    "umschreibung": "Başımızın üstündeki, gündüz mavi, geceleri yıldızlı görünen sonsuz alan",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0086",
+    "antwort": "ıspanak",
+    "umschreibung": "Temel Reis'in kutusundan yiyip güçlendiği, yeşil yapraklı sebze",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0087",
+    "antwort": "kestane",
+    "umschreibung": "Kışın sokakta közde pişirilip satılan, parlak kahverengi kabuklu yemiş",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0088",
+    "antwort": "menemen",
+    "umschreibung": "Domates, biber ve yumurtanın tavada birlikte pişirildiği kahvaltılık yemek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0089",
+    "antwort": "kolonya",
+    "umschreibung": "Misafire ve otobüs yolculuğunda ellere dökülen, limon kokulu ferahlatıcı sıvı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0090",
+    "antwort": "tencere",
+    "umschreibung": "Yemeğin ocakta pişirildiği, kapaklı ve kulplu derin kap",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0091",
+    "antwort": "ahtapot",
+    "umschreibung": "Sekiz kollu, tehlikede mürekkep püskürten deniz hayvanı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0092",
+    "antwort": "papağan",
+    "umschreibung": "Renkli tüylü, insan sesini taklit edebilen konuşkan kuş",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0093",
+    "antwort": "satranç",
+    "umschreibung": "Şah, vezir ve atların siyah beyaz kareli tahtada yarıştığı strateji oyunu",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0094",
+    "antwort": "hemşire",
+    "umschreibung": "Hastanede doktora yardım eden, hastalara iğne yapıp bakan sağlık çalışanı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0095",
+    "antwort": "postacı",
+    "umschreibung": "Mektupları ve paketleri kapı kapı dolaşıp evlere getiren kişi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0096",
+    "antwort": "semaver",
+    "umschreibung": "İçinde kömür yanan, piknikte çayın demlendiği, musluklu metal kazan",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0097",
+    "antwort": "hentbol",
+    "umschreibung": "Topun elle atıldığı, yedişer kişilik takımlarla salonda oynanan spor",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0098",
+    "antwort": "tarhana",
+    "umschreibung": "Yoğurt, un ve sebzelerle yapılıp kurutulan, geleneksel çorbalık toz",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0099",
+    "antwort": "kemençe",
+    "umschreibung": "Karadeniz'de horonda çalınan, dizde tutulup yayla çalınan küçük telli çalgı",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0100",
+    "antwort": "ıhlamur",
+    "umschreibung": "Kışın soğuk algınlığına iyi gelsin diye içilen, sarı çiçekli ağacın çayı",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0101",
+    "antwort": "lahmacun",
+    "umschreibung": "İnce hamur üstüne kıyma sürülüp fırında pişen, limon sıkılıp dürülen yiyecek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0102",
+    "antwort": "kahvaltı",
+    "umschreibung": "Sabahları peynir, zeytin, yumurta ve çayla yapılan günün ilk öğünü",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0103",
+    "antwort": "sarımsak",
+    "umschreibung": "Keskin kokulu, dişlerden oluşan, cacığa ve mantıya konan beyaz bitki",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0104",
+    "antwort": "portakal",
+    "umschreibung": "Kışın yenen, turuncu kabuklu, suyu sıkılıp içilen meyve",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0105",
+    "antwort": "dondurma",
+    "umschreibung": "Yazın külahta yenen soğuk tatlı; Maraş usulü olanı uzayıp çekilir",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0106",
+    "antwort": "bisiklet",
+    "umschreibung": "İki tekerlekli, pedal çevirerek sürülen, motoru olmayan taşıt",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0107",
+    "antwort": "öğretmen",
+    "umschreibung": "Okulda sınıfın önünde ders anlatan, ödev veren kişi",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0108",
+    "antwort": "sandalye",
+    "umschreibung": "Masanın etrafına dizilen, sırtı olan dört ayaklı oturma eşyası",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0109",
+    "antwort": "ayakkabı",
+    "umschreibung": "Dışarı çıkarken çorabın üstüne giyilen, bağcıklı ya da cırtlı olabilen şey",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0110",
+    "antwort": "çikolata",
+    "umschreibung": "Kakaodan yapılan, sütlüsü ve bitteri olan, tablet halinde satılan tatlı",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0111",
+    "antwort": "mercimek",
+    "umschreibung": "Kırmızısından çorbası yapılan, küçük ve yassı taneli baklagil",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0112",
+    "antwort": "ilkbahar",
+    "umschreibung": "Kıştan sonra gelen, ağaçların çiçek açtığı mevsim",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0113",
+    "antwort": "sonbahar",
+    "umschreibung": "Yazdan sonra gelen, yaprakların sararıp döküldüğü mevsim",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0114",
+    "antwort": "yıldırım",
+    "umschreibung": "Fırtınada gökyüzünden yere inen, çok güçlü elektrik boşalması",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0115",
+    "antwort": "voleybol",
+    "umschreibung": "Topun elle filenin üstünden karşıya vurulduğu, altışar kişilik takım sporu",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0116",
+    "antwort": "mühendis",
+    "umschreibung": "Köprü, makine ya da bina tasarlayan, teknik eğitim almış meslek sahibi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0117",
+    "antwort": "bahçıvan",
+    "umschreibung": "Parktaki çiçekleri sulayıp çimleri biçen, bitkilere bakan kişi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0118",
+    "antwort": "gökdelen",
+    "umschreibung": "Şehirlerde onlarca katı olan, bulutlara uzanan çok yüksek bina",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0119",
+    "antwort": "çekirdek",
+    "umschreibung": "Maç izlerken çitlenen ayçiçeği ya da kabak tohumu",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0120",
+    "antwort": "gergedan",
+    "umschreibung": "Burnunun üstünde boynuzu olan, kalın derili, iri Afrika hayvanı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0121",
+    "antwort": "maydanoz",
+    "umschreibung": "Her işe karışan kişiye benzetilen, ince kıyılıp salataya konan yeşil ot",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0122",
+    "antwort": "yanardağ",
+    "umschreibung": "Ağzından kızgın lav ve kül püskürten tepe; volkan da denir",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0123",
+    "antwort": "pastırma",
+    "umschreibung": "Çemenle kaplanıp kurutulan, Kayseri'nin meşhur baharatlı et ürünü",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0124",
+    "antwort": "flamingo",
+    "umschreibung": "Tek ayağı üstünde dinlenen, pembe tüylü, uzun bacaklı su kuşu",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0125",
+    "antwort": "barbunya",
+    "umschreibung": "Pembe benekli bir fasulye çeşidi; aynı zamanda kırmızı bir balığın adı",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0126",
+    "antwort": "mandalina",
+    "umschreibung": "Portakala benzeyen ama daha küçük, kabuğu kolay soyulan kış meyvesi",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0127",
+    "antwort": "salatalık",
+    "umschreibung": "Yeşil kabuklu, uzun, cacığa doğranan sulu ve serin sebze",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0128",
+    "antwort": "buzdolabı",
+    "umschreibung": "Mutfakta yiyecekleri ve içecekleri soğuk tutan büyük beyaz cihaz",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0129",
+    "antwort": "çaydanlık",
+    "umschreibung": "Altında su kaynayan, üstünde demlik duran, iki katlı mutfak kabı",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0130",
+    "antwort": "battaniye",
+    "umschreibung": "Kanepede üşüyünce üstümüze örttüğümüz yumuşak, kalın örtü",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0131",
+    "antwort": "basketbol",
+    "umschreibung": "Topu potadaki çembere atmaya çalıştığın, NBA ile ünlü spor",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0132",
+    "antwort": "gökkuşağı",
+    "umschreibung": "Yağmurdan sonra güneş çıkınca havada beliren yedi renkli yay",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0133",
+    "antwort": "itfaiyeci",
+    "umschreibung": "Yangını söndüren, kırmızı araçla siren çalarak gelen kahraman",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0134",
+    "antwort": "veteriner",
+    "umschreibung": "Hasta kedi, köpek ve diğer hayvanları tedavi eden doktor",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0135",
+    "antwort": "hamburger",
+    "umschreibung": "İki yuvarlak ekmek arasında köfte, marul ve sos olan fast food",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0136",
+    "antwort": "kütüphane",
+    "umschreibung": "Kitapların sessizce okunup ödünç alındığı yer",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0137",
+    "antwort": "denizaltı",
+    "umschreibung": "Su yüzeyinin derinlerinde ilerleyebilen, periskopu olan gemi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0138",
+    "antwort": "karabiber",
+    "umschreibung": "Yemeklere serpilen, siyah renkli, öğütülmüş acımsı baharat",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0139",
+    "antwort": "kuruyemiş",
+    "umschreibung": "Fındık, fıstık, leblebi ve çekirdeğin hepsine birden verilen ad",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0140",
+    "antwort": "salyangoz",
+    "umschreibung": "Sırtında kabuğunu taşıyan, çok yavaş ilerleyen sümüklü hayvan",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0141",
+    "antwort": "bukalemun",
+    "umschreibung": "Bulunduğu yere göre renk değiştirerek saklanabilen sürüngen",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0142",
+    "antwort": "tavuskuşu",
+    "umschreibung": "Kuyruk tüylerini yelpaze gibi açan, renkli ve gösterişli bir hayvan",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0143",
+    "antwort": "trambolin",
+    "umschreibung": "Üstünde zıplanan, yaylı ve gergin brandalı bahçe oyuncağı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0144",
+    "antwort": "kalorifer",
+    "umschreibung": "Kışın evi ısıtan, odalardaki peteklerden sıcak su geçen sistem",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0145",
+    "antwort": "muhallebi",
+    "umschreibung": "Süt, şeker ve nişastayla yapılan, üstüne tarçın serpilen sütlü tatlı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0146",
+    "antwort": "kırlangıç",
+    "umschreibung": "Çatal kuyruklu, baharın gelişini haber veren, saçak altına yuva yapan kuş",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0147",
+    "antwort": "pişmaniye",
+    "umschreibung": "İzmit'in meşhur, ince tel tel ayrılan, pamuk gibi tatlısı",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0148",
+    "antwort": "kazandibi",
+    "umschreibung": "Altı hafifçe yakılarak yapılan, karamelize tabanlı geleneksel sütlü tatlı",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0149",
+    "antwort": "kuşkonmaz",
+    "umschreibung": "Almanya'da baharda beyazı çok sevilen, ince uzun filizleri yenen sebze",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0150",
+    "antwort": "portmanto",
+    "umschreibung": "Evin girişinde montların ve şapkaların asıldığı ayaklı askılık",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0151",
+    "antwort": "bilgisayar",
+    "umschreibung": "Ekranı, klavyesi ve faresi olan, ödev yapıp oyun oynadığın cihaz",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0152",
+    "antwort": "televizyon",
+    "umschreibung": "Akşamları dizi ve maç izlediğimiz, salondaki büyük ekranlı cihaz",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0153",
+    "antwort": "kaplumbağa",
+    "umschreibung": "Sırtında sert kabuk taşıyan, çok yavaş yürüyen, uzun yaşayan sürüngen",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0154",
+    "antwort": "helikopter",
+    "umschreibung": "Tepesindeki büyük pervaneyle dikine havalanabilen hava taşıtı",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0155",
+    "antwort": "havalimanı",
+    "umschreibung": "Uçakların kalkıp indiği, pasaport kontrolünden geçtiğimiz yer",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0156",
+    "antwort": "kahverengi",
+    "umschreibung": "Çikolata, toprak ve kestane kabuğunu tarif ettiğimiz koyu ton",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0157",
+    "antwort": "motosiklet",
+    "umschreibung": "İki tekerlekli, benzinle çalışan, kask takarak binilen hızlı taşıt",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0158",
+    "antwort": "üniversite",
+    "umschreibung": "Liseden sonra okunan, fakülteleri ve kampüsü olan yüksek okul",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0159",
+    "antwort": "sivrisinek",
+    "umschreibung": "Yaz geceleri kulağımızın dibinde vızıldayıp ısıran, kaşıntı bırakan küçük böcek",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0160",
+    "antwort": "kalemtıraş",
+    "umschreibung": "Okul çantasında taşınan, körelen kurşun uçları yeniden sivrilten küçük alet",
+    "schwierigkeit": 1
+  },
+  {
+    "id": "tr-0161",
+    "antwort": "kertenkele",
+    "umschreibung": "Duvarlarda güneşlenen, tehlikede kuyruğunu koparıp kaçan küçük sürüngen",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0162",
+    "antwort": "uğurböceği",
+    "umschreibung": "Kırmızı üstüne siyah benekli, şans getirdiğine inanılan, eline konunca sevinilen minik canlı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0163",
+    "antwort": "denizanası",
+    "umschreibung": "Şeffaf, jöle gibi gövdeli, yüzerken dokununca cildi yakabilen, suda süzülen canlı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0164",
+    "antwort": "fotoğrafçı",
+    "umschreibung": "Düğünlerde ve stüdyoda makinesiyle resim çeken meslek sahibi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0165",
+    "antwort": "elektrikçi",
+    "umschreibung": "Prizler, sigortalar ve kablolar bozulunca çağrılan usta",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0166",
+    "antwort": "karnıyarık",
+    "umschreibung": "Kızartılmış patlıcanın ortası açılıp kıymayla doldurularak fırında pişirildiği yemek",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0167",
+    "antwort": "zeytinyağı",
+    "umschreibung": "Ege'de küçük siyah ve yeşil meyvelerin sıkılmasıyla elde edilen, salataya dökülen sıvı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0168",
+    "antwort": "karnabahar",
+    "umschreibung": "Beyaz, çiçek gibi kümeli, brokoliye benzeyen kış sebzesi",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0169",
+    "antwort": "dondurmacı",
+    "umschreibung": "Maraş usulü tatlıyı uzatıp külahla çocuklara şaka yapan satıcı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0170",
+    "antwort": "mikrodalga",
+    "umschreibung": "Yemeği birkaç dakikada ısıtan, içinde dönen tablası olan mutfak cihazı",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "tr-0171",
+    "antwort": "hacıyatmaz",
+    "umschreibung": "Ne kadar itersen it, hep yeniden dik duran, altı yuvarlak oyuncak",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0172",
+    "antwort": "ornitorenk",
+    "umschreibung": "Ördek gagalı, yumurtlayan, Avustralya'da yaşayan tuhaf memeli",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0173",
+    "antwort": "kuzukulağı",
+    "umschreibung": "Ekşimsi yapraklı, salatası yapılan bahar otu; adında bir hayvan yavrusu geçer",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0174",
+    "antwort": "kronometre",
+    "umschreibung": "Yarışlarda süreyi saniyenin kesirlerine kadar ölçen alet",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "tr-0175",
+    "antwort": "dalgakıran",
+    "umschreibung": "Limanı açık denizin sert vuruşlarından korumak için yapılmış taş set",
+    "schwierigkeit": 3
+  }
+]
