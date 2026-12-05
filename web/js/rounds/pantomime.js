@@ -20,9 +20,9 @@ function katIcon(k, c, w) {
   return '<svg aria-hidden="true" width="' + w + '" height="' + w + '" viewBox="0 0 24 24" fill="none" stroke="' + c + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + (KAT_ICON[k] || KAT_ICON.gegenstand) + '</svg>';
 }
 
-// Alle bekommen dieselbe Mischung aus leichten und schweren Begriffen
+// Alle bekommen dieselbe Mischung; leichte Begriffe nur, wenn nichts anderes mehr da ist
 function drawTerm(game, E, kat) {
-  return E.ctx.content.draw('pantomime', (x) => x.kategorie === kat);
+  return E.ctx.content.draw('pantomime', (x) => x.kategorie === kat, (x) => x.schwierigkeit >= 2);
 }
 
 function guessersOf(game, actorId) {

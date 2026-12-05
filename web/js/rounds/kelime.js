@@ -18,8 +18,8 @@ function drawWords(game, E, p) {
     const file = 'kelime_' + lang;
     const loc = lang === 'tr' ? 'tr-TR' : 'de-DE';
     const lenOf = (w) => [...w.antwort.toLocaleUpperCase(loc)].length;
-    // Alle bekommen dieselbe Mischung aus leichten, mittleren und schweren Wörtern (faire Punkte)
-    const w = E.ctx.content.draw(file, (x) => lenOf(x) === len);
+    // Alle bekommen dieselbe Mischung (faire Punkte); leichte Wörter nur, wenn nichts anderes mehr da ist
+    const w = E.ctx.content.draw(file, (x) => lenOf(x) === len, (x) => x.schwierigkeit >= 2);
     if (w) {
       words.push({ id: w.id, a: [...upper(w.antwort, lang)], lang: lang, desc: w.umschreibung, len: len });
     }
