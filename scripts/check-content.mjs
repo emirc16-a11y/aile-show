@@ -82,6 +82,48 @@ for (const [f, loc, re] of [
   console.log(`${f}: ${list.length} Fragen`);
 }
 
+// Mahalle Kralı
+{
+  const f = 'mahalle.json';
+  const m = load(f);
+  const R = m.regeln || {};
+  for (const k of ['startgeld', 'maas', 'runden', 'chips', 'entscheidungSek', 'handelSek', 'zielSek']) {
+    if (!(R[k] > 0)) errors.push(`${f}: regeln.${k} fehlt`);
+  }
+  const felder = m.felder || [];
+  const typen = new Set(['start', 'laden', 'karte', 'pause', 'zabita', 'bayram']);
+  if (felder.length !== 24) errors.push(`${f}: ${felder.length} Felder (24 erwartet)`);
+  if (!felder[0] || felder[0].typ !== 'start') errors.push(`${f}: Feld 0 muss start sein`);
+  let laeden = 0;
+  felder.forEach((x, i) => {
+    if (!typen.has(x.typ)) errors.push(`${f} Feld ${i}: unbekannter typ ${x.typ}`);
+    if (!x.name) errors.push(`${f} Feld ${i}: Name fehlt`);
+    if (x.typ !== 'laden') return;
+    laeden++;
+    if (!m.gruppen || !m.gruppen[x.gruppe]) errors.push(`${f} ${x.name}: unbekannte Gruppe ${x.gruppe}`);
+    const p = x.preis;
+    const want = [p / 2, p * 1.5, p * 2.5].map(Math.round);
+    if (!Array.isArray(x.miete) || x.miete.join() !== want.join()) errors.push(`${f} ${x.name}: Miete ${x.miete} statt ${want}`);
+    if (x.ausbau !== Math.round(p / 2)) errors.push(`${f} ${x.name}: Ausbau ${x.ausbau} statt ${Math.round(p / 2)}`);
+  });
+  for (const [g, v] of Object.entries(m.gruppen || {})) {
+    if (!v.de || !v.tr || !/^#[0-9A-Fa-f]{6}$/.test(v.farbe || '')) errors.push(`${f} Gruppe ${g}: de/tr/farbe fehlt`);
+    if (!felder.some((x) => x.gruppe === g)) errors.push(`${f} Gruppe ${g}: kein Laden`);
+  }
+  for (const k of m.karten || []) {
+    checkId(f, k.id);
+    for (const l of ['de', 'tr']) if (!k[l] || !k[l].titel || !k[l].text) errors.push(`${f} ${k.id}: ${l}-Text fehlt`);
+  }
+  for (const z of m.ziele || []) {
+    checkId(f, z.id);
+    if (!(z.bonus > 0)) errors.push(`${f} ${z.id}: bonus fehlt`);
+    if (!z.de || !z.tr) errors.push(`${f} ${z.id}: de/tr fehlt`);
+  }
+  if ((m.karten || []).length < 12) errors.push(`${f}: weniger als 12 Karten`);
+  if ((m.ziele || []).length < 6) errors.push(`${f}: weniger als 6 Ziele`);
+  console.log(`${f}: ${felder.length} Felder, ${laeden} Läden, ${(m.karten || []).length} Karten, ${(m.ziele || []).length} Ziele`);
+}
+
 if (errors.length) {
   console.error(`\n${errors.length} Fehler:\n- ` + errors.join('\n- '));
   process.exit(1);

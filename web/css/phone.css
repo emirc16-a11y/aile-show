@@ -77,3 +77,22 @@ body.has-hostbar #app { padding-bottom: 76px; }
 .mini.gold { background: var(--gold); color: #1A1300; }
 .mini.red { background: var(--red); }
 .pausebox { position: fixed; left: 0; right: 0; top: 0; padding: 10px; text-align: center; background: var(--red); font-weight: 800; z-index: 5; }
+
+/* Mahalle Kralı */
+.mk-ppill { margin-left: auto; font-size: 20px; font-weight: 900; background: var(--surface); border-radius: 999px; padding: 8px 14px; flex: 0 0 auto; }
+.mk-ppill.neg { color: #FF7A82; }
+.ptop .ppill + .mk-ppill, .ptop .mk-ppill + .ppill { margin-left: 8px; }
+.mk-goalbox { background: var(--surface); border-radius: 18px; padding: 14px 16px; display: flex; align-items: center; gap: 12px; box-shadow: inset 0 0 0 2px var(--gold); }
+.mk-gbtn, .mk-mv, .mk-sp { border: 0; border-radius: 18px; background: var(--surface); color: #fff; padding: 16px; display: flex; align-items: center; gap: 12px; font-family: inherit; font-size: 18px; font-weight: 700; text-align: left; width: 100%; cursor: pointer; }
+.mk-gbtn { padding: 20px 18px; box-shadow: inset 0 0 0 2px var(--line); }
+.mk-mv { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 14px; padding: 14px 16px; }
+.mk-mv.bad { box-shadow: inset 0 0 0 2px var(--red); }
+.mk-mvn { width: 48px; height: 48px; border-radius: 14px; background: var(--surface-hi); font-size: 24px; font-weight: 900; display: flex; align-items: center; justify-content: center; }
+.mk-sp { padding: 10px 14px; font-size: 17px; box-shadow: inset 0 0 0 2px var(--line); }
+.mk-sp.on { box-shadow: inset 0 0 0 3px var(--gold); background: var(--surface-hi); }
+.mk-stripe { display: inline-block; width: 8px; height: 28px; border-radius: 4px; flex: none; }
+.mk-pshop { background: var(--surface); border-radius: 22px; overflow: hidden; }
+.mk-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; width: 100%; }
+.mk-step { border: 2px solid var(--line); border-radius: 14px; background: var(--surface); color: #fff; height: 52px; font-size: 18px; font-weight: 800; font-family: inherit; cursor: pointer; }
+.mk-money { display: flex; align-items: center; gap: 10px; }
+.mk-offer { display: grid; grid-template-columns: minmax(0, 1fr) 28px minmax(0, 1fr); align-items: center; gap: 8px; }

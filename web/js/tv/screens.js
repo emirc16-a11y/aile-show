@@ -2,7 +2,7 @@
 import { esc, avatar, fmt, byId, active, CROWN_SVG, CHECK_SVG } from '../util.js';
 import { t } from '../i18n.js';
 import { header, scorebar } from './ui.js';
-import { estimate, LENGTHS, currentRound } from '../state.js';
+import { estimate, estimateGame, LENGTHS, currentRound } from '../state.js';
 import { qrSvg } from './qr.js';
 
 function langLabel(L, l) { return t(L, l === 'tr' ? 'langTR' : l === 'de' ? 'langDE' : 'langMIX'); }
@@ -27,17 +27,23 @@ export function lobby(game, L, x) {
   const lens = ['kurz', 'normal', 'lang'].map((k) => '<span class="lc' + (game.length === k ? ' on' : '') + '">' +
     t(L, 'len' + k.charAt(0).toUpperCase() + k.slice(1)) + '</span>').join('');
 
+  const mk = game.game === 'mahalle';
+  const n = Math.max(active(game).length, 3);
+  const sel = '<span class="tag gold">' + t(L, 'gewaehlt') + '</span>';
+  const detail = mk
+    ? '<div class="hs lenchips" style="--g:8px"><span class="lc on">' + esc(t(L, 'mkLobbyInfo', { n: 10, geld: '₺1.500' })) + '</span>' +
+      '<span class="soft" style="font-size:16px;margin-left:12px">' + t(L, 'minutes', { n: estimateGame(game, n) }) + '</span></div>'
+    : '<div class="vs" style="--g:10px"><div class="soft" style="font-size:17px">' + t(L, 'r_kelime') + twice(info.kel) + ' · ' + t(L, 'r_pantomime') + twice(info.pan) + ' · ' + t(L, 'r_werkenntwen_short') + ' <span class="gold">' + t(L, 'x2') + '</span></div>' +
+      '<div class="hs lenchips" style="--g:8px"><span class="muted" style="font-size:16px;margin-right:4px">' + t(L, 'spiellaenge') + '</span>' + lens +
+      '<span class="soft" style="font-size:16px;margin-left:12px">' + t(L, 'minutes', { n: info.total }) + '</span></div></div>';
   const left = '<div class="vs" style="--g:20px;min-width:0">' +
     '<div class="vs" style="--g:10px"><span class="redpill">' + t(L, 'show') + '</span>' +
     '<h1 class="logo"><span class="gold">AİLE</span> SHOW</h1><div class="bulbs" aria-hidden="true"></div></div>' +
     '<p class="soft" style="margin:0;font-size:22px;line-height:1.35">' + t(L, 'slogan') + '</p>' +
     '<div class="vs" style="--g:10px">' +
-    card('1', false, t(L, 'r_kelime') + twice(info.kel), t(L, 'r_kelime_sub'), '') +
-    card('2', false, t(L, 'r_pantomime') + twice(info.pan), t(L, 'r_pantomime_sub'), '') +
-    card('3', true, t(L, 'r_werkenntwen'), t(L, 'r_werkenntwen_sub'), '<span class="gold-pill" style="font-size:15px;padding:6px 10px">' + t(L, 'x2') + '</span>', true) +
-    '</div>' +
-    '<div class="hs lenchips" style="--g:8px"><span class="muted" style="font-size:16px;margin-right:4px">' + t(L, 'spiellaenge') + '</span>' + lens +
-    '<span class="soft" style="font-size:16px;margin-left:12px">' + t(L, 'minutes', { n: info.total }) + '</span></div>' +
+    card('1', false, t(L, 'g_quiz'), t(L, 'g_quiz_sub'), mk ? '' : sel, !mk) +
+    card('2', false, t(L, 'r_mahalle'), t(L, 'g_mahalle_sub'), mk ? sel : '', mk) +
+    '</div>' + detail +
     '<div class="hs" style="--g:12px;margin-top:auto">' +
     '<button class="tvbtn" data-focus data-cmd="new">' + t(L, 'newGame') + '</button>' +
     '<button class="tvbtn" data-focus data-cmd="liga">' + t(L, 'liga') + '</button>' +
@@ -77,6 +83,7 @@ export function lobby(game, L, x) {
 export function roundFrame(game, L, x) {
   const R = currentRound(game);
   const v = R.tv(game, L);
+  if (v.full) return '<div class="screen mkscreen">' + v.body + '</div>';
   const no = game.roundIdx + 1;
   const final = game.round.id === 'werkenntwen';
   const titleKey = final ? 'r_werkenntwen_short' : 'r_' + game.round.id;
@@ -90,6 +97,7 @@ export function roundFrame(game, L, x) {
 export function intro(game, L, x) {
   const id = game.plan[game.roundIdx];
   const final = id === 'werkenntwen';
+  const mk = id === 'mahalle';
   const no = game.roundIdx + 1;
   let text = t(L, 'intro_' + id);
   if (id === 'kelime' && x.settings.anfaenger) text = t(L, 'intro_kelime_easy');
@@ -97,7 +105,7 @@ export function intro(game, L, x) {
   const host = byId(game.players, game.hostId);
   return '<div class="screen">' +
     '<div class="fill center vs" style="--g:26px">' +
-    '<span class="badge' + (final ? ' red' : '') + '" style="font-size:22px;padding:8px 16px">' + (final ? t(L, 'finale') : t(L, 'runde', { n: no })) + '</span>' +
+    '<span class="badge' + (final ? ' red' : '') + '" style="font-size:22px;padding:8px 16px">' + (mk ? t(L, 'mkSpielBadge') : final ? t(L, 'finale') : t(L, 'runde', { n: no })) + '</span>' +
     '<div class="logo" style="font-size:84px">' + esc(t(L, final ? 'r_werkenntwen_short' : 'r_' + id)) + '</div>' +
     (final ? '<span class="gold-pill" style="font-size:24px">' + t(L, 'x2') + '</span>' : '<div class="bulbs" style="width:420px"></div>') +
     '<p class="soft" style="margin:0;font-size:26px;line-height:1.45;max-width:980px">' + esc(text) + '</p>' +
@@ -148,7 +156,7 @@ export function sieger(game, L, x) {
     const place = i === 1 ? 1 : i === 0 ? 2 : 3;
     pod += '<div class="pod">' + avatar(p, place === 1 ? 96 : 68, { crown: place === 1 }) +
       '<div style="font-size:' + (place === 1 ? 34 : 24) + 'px;font-weight:900;text-align:center;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' + esc(p.name) + '</div>' +
-      '<div class="num gold" style="font-size:24px;font-weight:800">' + fmt(p.score) + '</div>' +
+      '<div class="num gold" style="font-size:24px;font-weight:800">' + (game.game === 'mahalle' ? '₺' : '') + fmt(p.score) + '</div>' +
       '<div class="podblock" style="height:' + heights[i] + 'px;background:' + colors[i] + ';color:#0A1433">' + place + '</div></div>';
   });
   pod += '</div>';
@@ -156,7 +164,7 @@ export function sieger(game, L, x) {
   const host = byId(game.players, game.hostId);
   return '<div class="screen"><div class="fill center vs" style="--g:18px">' +
     '<span class="badge red" style="font-size:20px;padding:8px 14px">' + t(L, 'siegerehrung') + '</span>' +
-    '<div class="logo" style="font-size:64px">' + esc(t(L, 'gewinnt', { name: r[0].name })) + '</div>' +
+    '<div class="logo" style="font-size:64px">' + esc(t(L, game.game === 'mahalle' ? 'mkKrali' : 'gewinnt', { name: r[0].name })) + '</div>' +
     pod +
     (r.length > 1 ? '<div class="hs" style="--g:14px;font-size:28px;font-weight:800">' + avatar(lastP, 44) + '<span>' + esc(t(L, 'cay', { name: lastP.name })) + '</span><svg aria-hidden="true" width="34" height="40" viewBox="0 0 34 40"><path d="M10 14h14l-2 18H12z" fill="#E8323C"/><path d="M8 6h18l-3 26H11z" fill="none" stroke="#fff" stroke-width="2"/><ellipse cx="17" cy="36" rx="12" ry="2.5" fill="#FFC233"/></svg></div>' : '') +
     '<div class="hs" style="--g:16px"><button class="tvbtn" data-focus data-cmd="next">' + t(L, 'nochmal') + '</button>' +
@@ -170,14 +178,19 @@ export function ligaStats(rows) {
   const ym = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0');
   const table = {};
   const monthWins = {};
+  const monthBy = { quiz: {}, mahalle: {} };
   (rows || []).forEach((g) => {
+    const spiel = g.laenge === 'mahalle' ? 'mahalle' : 'quiz';
     (g.spieler || []).forEach((s) => {
-      const e = table[s.name] || (table[s.name] = { name: s.name, spiele: 0, siege: 0, cay: 0, punkte: 0 });
+      const e = table[s.name] || (table[s.name] = { name: s.name, spiele: 0, siege: 0, quiz: 0, mahalle: 0, cay: 0, punkte: 0 });
       e.spiele++; e.punkte += s.punkte || 0;
     });
-    if (table[g.sieger]) table[g.sieger].siege++;
+    if (table[g.sieger]) { table[g.sieger].siege++; table[g.sieger][spiel]++; }
     if (table[g.letzter] && (g.spieler || []).length > 1) table[g.letzter].cay++;
-    if (String(g.datum || g.created_at || '').slice(0, 7) === ym) monthWins[g.sieger] = (monthWins[g.sieger] || 0) + 1;
+    if (String(g.datum || g.created_at || '').slice(0, 7) === ym) {
+      monthWins[g.sieger] = (monthWins[g.sieger] || 0) + 1;
+      monthBy[spiel][g.sieger] = (monthBy[spiel][g.sieger] || 0) + 1;
+    }
   });
   const list = Object.keys(table).map((k) => table[k]).sort((a, b) => b.siege - a.siege || (b.punkte / b.spiele) - (a.punkte / a.spiele));
   // Champion: meiste Siege im aktuellen Monat, bei Gleichstand der jüngste Sieger
@@ -195,7 +208,7 @@ export function ligaStats(rows) {
     for (let i = rows.length - 1; i >= 0 && rows[i].sieger === w; i--) n++;
     streak = { name: w, n: n };
   }
-  return { list: list, monthWins: monthWins, champion: champion, streak: streak, month: now.getMonth(), games: (rows || []).length, last: rows && rows.length ? rows[rows.length - 1] : null };
+  return { list: list, monthWins: monthWins, monthBy: monthBy, champion: champion, streak: streak, month: now.getMonth(), games: (rows || []).length, last: rows && rows.length ? rows[rows.length - 1] : null };
 }
 
 export function ligaScreen(L, liga) {
@@ -208,11 +221,15 @@ export function ligaScreen(L, liga) {
     const months = t(L, 'monat');
     const mw = Object.keys(s.monthWins).sort((a, b) => s.monthWins[b] - s.monthWins[a]).slice(0, 6);
     let mh = '';
-    mw.forEach((n) => { mh += '<div class="hs" style="--g:12px;font-size:22px"><span class="grow" style="font-weight:700">' + (n === s.champion ? '<span style="display:inline-block;width:22px;height:22px;vertical-align:-3px;margin-right:6px">' + CROWN_SVG + '</span>' : '') + esc(n) + '</span><span class="num gold" style="font-weight:900">' + s.monthWins[n] + '</span></div>'; });
+    mw.forEach((n) => {
+      const q = (s.monthBy && s.monthBy.quiz[n]) || 0, m = (s.monthBy && s.monthBy.mahalle[n]) || 0;
+      mh += '<div class="hs" style="--g:12px;font-size:22px"><span class="grow" style="font-weight:700">' + (n === s.champion ? '<span style="display:inline-block;width:22px;height:22px;vertical-align:-3px;margin-right:6px">' + CROWN_SVG + '</span>' : '') + esc(n) + '</span>' +
+        '<span class="muted" style="font-size:14px">' + esc(t(L, 'ligaSplit', { q: q, m: m })) + '</span><span class="num gold" style="font-weight:900">' + s.monthWins[n] + '</span></div>';
+    });
     if (!mh) mh = '<div class="muted">–</div>';
     let rows = '';
     s.list.slice(0, 8).forEach((e, i) => {
-      rows += '<tr><td><b>' + (i + 1) + '. ' + esc(e.name) + '</b></td><td class="num">' + e.spiele + '</td><td class="num gold"><b>' + e.siege + '</b></td><td class="num">' + fmt(Math.round(e.punkte / Math.max(1, e.spiele))) + '</td><td class="num">' + e.cay + '</td></tr>';
+      rows += '<tr><td><b>' + (i + 1) + '. ' + esc(e.name) + '</b></td><td class="num">' + e.spiele + '</td><td class="num gold"><b>' + e.siege + '</b></td><td class="num">' + (e.quiz || 0) + '</td><td class="num">' + (e.mahalle || 0) + '</td><td class="num">' + e.cay + '</td></tr>';
     });
     body = '<div class="fill" style="display:grid;grid-template-columns:380px minmax(0,1fr);grid-gap:28px;gap:28px;min-height:0">' +
       '<div class="vs" style="--g:16px">' +
@@ -222,7 +239,7 @@ export function ligaScreen(L, liga) {
       (s.streak && s.streak.n >= 2 ? '<div class="card" style="padding:18px 24px;font-size:20px"><span class="muted" style="font-size:15px;display:block;margin-bottom:6px">' + t(L, 'serie') + '</span>' + esc(t(L, 'serieText', { name: s.streak.name, n: s.streak.n })) + '</div>' : '') +
       '</div>' +
       '<div class="card" style="padding:20px 24px;overflow:hidden"><div class="muted" style="font-size:15px;margin-bottom:8px">' + t(L, 'ewig') + '</div>' +
-      '<table class="ltable"><tr><th></th><th>' + t(L, 'spiele') + '</th><th>' + t(L, 'siege') + '</th><th>' + t(L, 'schnitt') + '</th><th>' + t(L, 'cayCount') + '</th></tr>' + rows + '</table></div>' +
+      '<table class="ltable"><tr><th></th><th>' + t(L, 'spiele') + '</th><th>' + t(L, 'siege') + '</th><th>' + t(L, 'g_quiz') + '</th><th>Mahalle</th><th>' + t(L, 'cayCount') + '</th></tr>' + rows + '</table></div>' +
       '</div>';
   }
   return '<div class="screen">' + '<div class="head"><div class="hs" style="--g:12px"><span class="badge">' + t(L, 'liga').toLocaleUpperCase(L === 'tr' ? 'tr-TR' : 'de-DE') + '</span><h1 class="htitle">' + t(L, 'ligaTitel') + '</h1></div><div></div>' +

@@ -7,6 +7,7 @@ import { tLeft, clock, byId } from '../util.js';
 import { t } from '../i18n.js';
 import * as S from './screens.js';
 import { roundFrame } from './screens.js';
+import { useData } from '../rounds/mahalle.js';
 
 const SKEY = 'aile.settings';
 const settings = Object.assign({ anfaenger: false, lautstaerke: 'normal', tvLang: 'de' }, readJSON(SKEY));
@@ -181,6 +182,7 @@ function boot() {
   render();
   Promise.all([loadContent(base), ping()]).then(function (res) {
     content = res[0];
+    useData(content.raw.mahalle);
     const saved = loadSaved();
     const g = saved || newGame();
     engine = createEngine(g, {

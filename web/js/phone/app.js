@@ -3,7 +3,8 @@ import { connect } from '../net.js';
 import { uid, esc, avatar, byId, active, fmt, clock, tLeft, CROWN_SVG } from '../util.js';
 import { t, uiLang } from '../i18n.js';
 import { ROUNDS } from '../rounds/index.js';
-import { LENGTHS, estimate } from '../state.js';
+import { LENGTHS, estimate, estimateGame } from '../state.js';
+import { useData } from '../rounds/mahalle.js';
 import { top, btn, card, note } from './ui.js';
 
 const app = document.getElementById('app');
@@ -35,6 +36,8 @@ let helloTimer = null;
 let lastAutoJoin = 0;
 function jkey() { return 'aile.joined.' + room + (tag ? '.' + tag : ''); }
 let wakeLock = null;
+// Nur auf diesem Handy: Zwischenstände von Eingaben (Gebot, Handelsangebot)
+const local = {};
 
 function L() { const me = game && byId(game.players, pid); return me ? uiLang(me) : (profile.lang === 'tr' ? 'tr' : (navigator.language || '').indexOf('tr') === 0 && !profile.name ? 'tr' : 'de'); }
 
@@ -97,16 +100,19 @@ function lobbyScreen(me) {
   if (isHost) {
     hostPart = card('<div class="hs" style="--g:8px"><span style="display:inline-block;width:22px;height:22px">' + CROWN_SVG + '</span><b>' + t(lang, 'duBistHost') + '</b></div>' +
       '<div class="psoft">' + t(lang, 'hostInfo') + '</div>' +
-      '<div class="plabel">' + t(lang, 'spiellaenge') + '</div>' +
+      '<div class="plabel">' + t(lang, 'spielWahl') + '</div>' +
+      '<div class="seg">' + [['quiz', t(lang, 'g_quiz')], ['mahalle', t(lang, 'r_mahalle')]].map((g) => '<button type="button" class="' + (game.game === g[0] ? 'on' : '') + '" data-act=\'' + esc(JSON.stringify({ type: 'host:game', value: g[0] })) + '\'>' + esc(g[1]) + '</button>').join('') + '</div>' +
+      '<div class="psoft small">' + esc(game.game === 'mahalle' ? t(lang, 'g_mahalle_sub') : t(lang, 'g_quiz_sub')) + '</div>' +
+      (game.game === 'mahalle' ? '' : '<div class="plabel">' + t(lang, 'spiellaenge') + '</div>' +
       '<div class="seg">' + ['kurz', 'normal', 'lang'].map((k) => '<button type="button" class="' + (game.length === k ? 'on' : '') + '" data-act=\'' + esc(JSON.stringify({ type: 'host:length', value: k })) + '\'>' +
-        t(lang, 'len' + k.charAt(0).toUpperCase() + k.slice(1)) + '</button>').join('') + '</div>') +
+        t(lang, 'len' + k.charAt(0).toUpperCase() + k.slice(1)) + '</button>').join('') + '</div>')) +
       (n < 2 ? note(t(lang, 'allein')) : '') +
-      '<div class="pbottom">' + btn(t(lang, 'showStarten'), t(lang, 'mitN', { n: n, d: t(lang, 'minutes', { n: estimate(game.length, Math.max(n, 1)) }) }), { type: 'host:start' }, 'gold') + '</div>';
+      '<div class="pbottom">' + btn(t(lang, 'showStarten'), t(lang, 'mitN', { n: n, d: t(lang, 'minutes', { n: estimateGame(game, Math.max(n, 1)) }) }), { type: 'host:start' }, 'gold') + '</div>';
   }
   return {
     main: top(me, t(lang, 'duBistDabei')) +
       card('<div class="plabel">' + t(lang, 'dabei') + ' · ' + t(lang, 'ofN', { n: n }) + '</div><div class="plist2">' + list + '</div>') +
-      (isHost ? '' : note(esc(t(lang, 'warteStart', { name: host ? host.name : '…' })))) +
+      (isHost ? '' : card('<div class="plabel">' + t(lang, 'spielWahl') + '</div><div class="ph2">' + esc(game.game === 'mahalle' ? t(lang, 'r_mahalle') : t(lang, 'g_quiz')) + '</div>') + note(esc(t(lang, 'warteStart', { name: host ? host.name : '…' })))) +
       '<button type="button" class="pbtn ghost" data-ui="edit"><span class="pbtn-l small">' + t(lang, 'bearbeiten') + '</span></button>' +
       hostPart,
   };
@@ -119,7 +125,7 @@ function introScreen(me) {
   if (id === 'pantomime' && active(game).length >= 5) text = t(lang, 'intro_pantomime_team');
   const final = id === 'werkenntwen';
   return {
-    main: top(me, final ? t(lang, 'finale') : t(lang, 'runde', { n: game.roundIdx + 1 })) +
+    main: top(me, id === 'mahalle' ? t(lang, 'mkSpielBadge') : final ? t(lang, 'finale') : t(lang, 'runde', { n: game.roundIdx + 1 })) +
       card('<h1 class="ph1">' + esc(t(lang, final ? 'r_werkenntwen_short' : 'r_' + id)) + '</h1>' + (final ? '<span class="pgold-pill" style="align-self:flex-start">' + t(lang, 'x2') + '</span>' : '') +
         '<div class="psoft">' + esc(text) + '</div>') +
       (game.hostId === pid ? '<div class="pbottom">' + btn(t(lang, 'weiter'), '', { type: 'host:next' }, 'gold') + '</div>' : note(t(lang, 'gleich'))),
@@ -134,7 +140,7 @@ function rankList(lang) {
   ranking().forEach((p, i) => {
     if (p.score !== last) { place = i + 1; last = p.score; }
     h += '<div class="prow2"><b class="muted" style="width:26px">' + place + '.</b>' + avatar(p, 32) + '<span style="flex:1;font-weight:700;font-size:17px">' + esc(p.name) +
-      '</span><b class="gold num">' + fmt(p.score) + '</b></div>';
+      '</span><b class="gold num">' + (game.game === 'mahalle' && game.phase !== 'lobby' ? '₺' : '') + fmt(p.score) + '</b></div>';
   });
   return '<div class="plist2">' + h + '</div>';
 }
@@ -161,7 +167,7 @@ function siegerScreen(me) {
   const first = r[0], lastP = r[r.length - 1];
   return {
     main: top(me, t(lang, 'siegerehrung')) +
-      card('<h1 class="ph1 gold">' + esc(t(lang, 'gewinnt', { name: first ? first.name : '' })) + '</h1>' +
+      card('<h1 class="ph1 gold">' + esc(t(lang, game.game === 'mahalle' ? 'mkKrali' : 'gewinnt', { name: first ? first.name : '' })) + '</h1>' +
         '<div class="psoft">' + esc(t(lang, 'deinPlatz', { n: myPlace() })) + '</div>' + rankList(lang) +
         (r.length > 1 ? '<div class="ph2">' + esc(t(lang, 'cay', { name: lastP.name })) + '</div>' : '')) +
       (game.hostId === pid ? '<div class="pbottom">' + btn(t(lang, 'nochmal'), '', { type: 'host:next' }, 'gold') + '</div>' : ''),
@@ -229,7 +235,7 @@ function compute() {
   else if (game.phase === 'sieger') v = siegerScreen(me);
   else {
     const R = ROUNDS[game.round.id];
-    v = R.phone(game, me, priv, { lang: lang, isHost: game.hostId === pid, actAs: actAsFor(game.hostId === pid) });
+    v = R.phone(game, me, priv, { lang: lang, isHost: game.hostId === pid, actAs: actAsFor(game.hostId === pid), local: local });
   }
   if (game.paused) v.main = '<div class="pausebox">' + t(lang, 'paused') + ' – ' + t(lang, 'pausedHint') + '</div>' + v.main;
   return v;
@@ -293,6 +299,10 @@ function onClick(e) {
   const ui = el.getAttribute('data-ui');
   if (ui) { handleUi(ui, el); return; }
   const a = JSON.parse(el.getAttribute('data-act'));
+  if (a.loc) {
+    Object.keys(a.loc).forEach((k) => { a[k] = local[a.loc[k]]; });
+    delete a.loc;
+  }
   if (a.input) {
     const inp = document.getElementById(a.input);
     a.text = inp ? inp.value : '';
@@ -307,6 +317,27 @@ function onClick(e) {
 }
 
 function handleUi(ui, el) {
+  if (ui === 'lset' || ui === 'ladd' || ui === 'ltog') {
+    const k = el.getAttribute('data-k');
+    const v = JSON.parse(el.getAttribute('data-v'));
+    if (ui === 'lset') local[k] = v;
+    else if (ui === 'ladd') {
+      const lo = parseFloat(el.getAttribute('data-min')), hi = parseFloat(el.getAttribute('data-max'));
+      let x = (Number(local[k]) || 0) + v;
+      if (!isNaN(hi)) x = Math.min(hi, x);
+      if (!isNaN(lo)) x = Math.max(lo, x);
+      local[k] = x;
+    } else {
+      const arr = Array.isArray(local[k]) ? local[k] : (local[k] = []);
+      const i = arr.indexOf(v);
+      if (i >= 0) arr.splice(i, 1); else arr.push(v);
+    }
+    const reset = el.getAttribute('data-reset');
+    if (reset) reset.split(',').forEach((r) => { local[r] = Array.isArray(local[r]) ? [] : 0; });
+    if (navigator.vibrate) navigator.vibrate(10);
+    render();
+    return;
+  }
   if (ui === 'seg') {
     const name = el.getAttribute('data-name');
     let val = el.getAttribute('data-val');
@@ -410,4 +441,5 @@ function start() {
   render();
 }
 const startedAt = Date.now();
+fetch('content/mahalle.json', { cache: 'no-cache' }).then((r) => r.json()).then((d) => { useData(d); if (gotState) render(); }).catch(() => { /* später erneut */ });
 start();

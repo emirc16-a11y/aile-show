@@ -2,7 +2,7 @@
 // Der Verlauf (welche IDs schon dran waren) liegt im localStorage des Fernsehers.
 import { shuffle } from './util.js';
 
-const FILES = ['kelime_tr', 'kelime_de', 'pantomime', 'fragen'];
+const FILES = ['kelime_tr', 'kelime_de', 'pantomime', 'fragen', 'mahalle'];
 const HKEY = 'aile.played';
 
 export function loadContent(base) {

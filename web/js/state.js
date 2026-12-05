@@ -9,7 +9,14 @@ export const LENGTHS = {
   lang: { plan: ['kelime', 'pantomime', 'kelime', 'pantomime', 'werkenntwen'], kelimeLens: [4, 5, 6, 7, 8, 9, 10], kelimeMs: 180000, panto: 2, fragen: 3 },
 };
 
-// Geschätzte Minuten für die Lobby
+export const GAMES = ['quiz', 'mahalle'];
+
+// Geschätzte Minuten für die Lobby (je nach gewähltem Spiel)
+export function estimateGame(game, n) {
+  if (game.game === 'mahalle') return Math.max(15, Math.round((Math.max(2, n) * 10 * 0.85 + 4) / 5) * 5);
+  return estimate(game.length, n);
+}
+
 export function estimate(length, n) {
   const L = LENGTHS[length];
   const k = Math.max(1, n);
@@ -33,6 +40,7 @@ export function newGame(prev) {
     players: [],
     hostId: null,
     length: (prev && prev.length) || 'normal',
+    game: (prev && prev.game) || 'quiz',
     plan: [],
     roundIdx: -1,
     round: null,
@@ -146,7 +154,7 @@ export function createEngine(game, ctx) {
       game.players.forEach((p) => { p.score = 0; p.pending = false; });
       game.players = game.players.filter((p) => p.online || p.id === game.hostId);
       const L = LENGTHS[game.length];
-      game.plan = L.plan.slice();
+      game.plan = game.game === 'mahalle' ? ['mahalle'] : L.plan.slice();
       game.roundIdx = 0;
       game.ligaSaved = false;
       game.lastResult = null;
@@ -233,7 +241,7 @@ export function createEngine(game, ctx) {
           spieler: r.map((p) => ({ name: p.name, punkte: p.score })),
           sieger: r[0].name,
           letzter: r[r.length - 1].name,
-          laenge: game.length,
+          laenge: game.game === 'mahalle' ? 'mahalle' : game.length,
         });
       }
     },
@@ -255,6 +263,8 @@ export function createEngine(game, ctx) {
     },
 
     adjust(pid, delta) {
+      const R = currentRound(game);
+      if (R && R.adjust && game.phase === 'round') { R.adjust(game, pid, delta, E); E.dirty = true; ctx.sound(delta > 0 ? 'ding' : 'buzz'); return; }
       const p = byId(game.players, pid);
       if (p) { p.score += delta; E.dirty = true; ctx.sound(delta > 0 ? 'ding' : 'buzz'); }
     },
@@ -270,6 +280,8 @@ export function createEngine(game, ctx) {
     passHost(pid) { if (byId(game.players, pid)) { game.hostId = pid; E.dirty = true; } },
 
     skipRound() {
+      const R = currentRound(game);
+      if (game.phase === 'round' && R && R.onSkip) { R.onSkip(game, E); E.dirty = true; return; }
       if (game.phase === 'round') E.endRound();
       else if (game.phase === 'intro') E.beginRound();
     },
@@ -294,6 +306,7 @@ export function createEngine(game, ctx) {
         if (!isHost) return null;
         const t = a.type.slice(5);
         if (t === 'length' && LENGTHS[a.value] && game.phase === 'lobby') { game.length = a.value; E.dirty = true; }
+        else if (t === 'game' && GAMES.indexOf(a.value) >= 0 && (game.phase === 'lobby' || game.phase === 'sieger')) { game.game = a.value; E.dirty = true; }
         else if (t === 'start') E.start();
         else if (t === 'pause') E.pause();
         else if (t === 'resume') E.resume();
