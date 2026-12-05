@@ -1,1052 +1,1052 @@
 [
   {
     "id": "de-0001",
-    "antwort": "brot",
-    "umschreibung": "Grundnahrungsmittel vom Bäcker, oft als Laib gekauft oder in Scheiben geschnitten",
-    "schwierigkeit": 1
+    "antwort": "lupe",
+    "umschreibung": "Macht Kleines groß, ohne dass es wächst",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0002",
-    "antwort": "auto",
-    "umschreibung": "Fahrzeug mit vier Rädern, Lenkrad und Motor für den Alltag",
-    "schwierigkeit": 1
+    "antwort": "kran",
+    "umschreibung": "Hat einen langen Hals, ist aber keine Giraffe",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0003",
-    "antwort": "hund",
-    "umschreibung": "Treues Haustier, das bellt und gern Gassi geht",
-    "schwierigkeit": 1
+    "antwort": "floh",
+    "umschreibung": "Winziger Hochspringer im Fell, gibt einem Markt seinen Namen",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0004",
-    "antwort": "käse",
-    "umschreibung": "Milchprodukt, das es zum Beispiel als Gouda, Emmentaler oder Feta gibt",
-    "schwierigkeit": 1
+    "antwort": "harz",
+    "umschreibung": "Klebrige Träne der Tanne",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0005",
-    "antwort": "baum",
-    "umschreibung": "Hohe Pflanze mit Stamm, Ästen und Blättern, wie sie im Wald wächst",
-    "schwierigkeit": 1
+    "antwort": "kies",
+    "umschreibung": "Knirscht unter den Schuhen im Biergarten",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0006",
-    "antwort": "ball",
-    "umschreibung": "Rundes, aufgepumptes Spielgerät zum Werfen, Kicken und Fangen",
-    "schwierigkeit": 1
+    "antwort": "gips",
+    "umschreibung": "Weiße Rüstung für den gebrochenen Arm",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0007",
-    "antwort": "mond",
-    "umschreibung": "Himmelskörper, der nachts leuchtet und die Erde umkreist",
-    "schwierigkeit": 1
+    "antwort": "watt",
+    "umschreibung": "Bei Ebbe läuft man hier über den Meeresboden",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0008",
-    "antwort": "haus",
-    "umschreibung": "Gebäude, in dem eine Familie wohnt, mit Dach, Türen und Fenstern",
-    "schwierigkeit": 1
+    "antwort": "tang",
+    "umschreibung": "Salat der Fische, am Strand angespült",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0009",
-    "antwort": "buch",
-    "umschreibung": "Gebundene Seiten zum Lesen, zum Beispiel ein Roman aus der Bibliothek",
-    "schwierigkeit": 1
+    "antwort": "reif",
+    "umschreibung": "Weißer Puder, den kalte Nächte aufs Gras streuen",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0010",
-    "antwort": "zahn",
-    "umschreibung": "Harter, weißer Teil im Mund, den man morgens und abends putzt",
-    "schwierigkeit": 1
+    "antwort": "rost",
+    "umschreibung": "Roter Pelz, den Eisen im Regen bekommt",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0011",
-    "antwort": "ente",
-    "umschreibung": "Wasservogel mit breitem Schnabel, der laut quakt",
+    "antwort": "moos",
+    "umschreibung": "Grünes Polster im Wald, wächst sogar auf Steinen",
     "schwierigkeit": 2
   },
   {
     "id": "de-0012",
-    "antwort": "herd",
-    "umschreibung": "Küchengerät mit Kochplatten, auf dem man Töpfe und Pfannen erhitzt",
-    "schwierigkeit": 2
+    "antwort": "furt",
+    "umschreibung": "Flussstelle, an der man ohne Brücke rüberkommt",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0013",
-    "antwort": "sofa",
-    "umschreibung": "Gepolstertes Möbelstück im Wohnzimmer, auf dem mehrere Personen sitzen können",
-    "schwierigkeit": 2
+    "antwort": "zinn",
+    "umschreibung": "Weiches Metall für alte Krüge und Löffel",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0014",
-    "antwort": "kran",
-    "umschreibung": "Hohe Maschine auf Baustellen, die schwere Lasten in die Luft hebt",
+    "antwort": "lack",
+    "umschreibung": "Glänzende letzte Schicht – Nägel bekommen ihn auch",
     "schwierigkeit": 2
   },
   {
     "id": "de-0015",
-    "antwort": "löwe",
-    "umschreibung": "Großkatze mit Mähne, die als König der Tiere gilt",
+    "antwort": "sieb",
+    "umschreibung": "Lässt Wasser durch, Nudeln nicht",
     "schwierigkeit": 2
   },
   {
     "id": "de-0016",
-    "antwort": "topf",
-    "umschreibung": "Kochgefäß mit Deckel und zwei Griffen für Suppe oder Nudeln",
+    "antwort": "föhn",
+    "umschreibung": "Warmer Wind aus der Steckdose",
     "schwierigkeit": 2
   },
   {
     "id": "de-0017",
-    "antwort": "rose",
-    "umschreibung": "Duftende Blume mit Dornen, oft rot und beliebt als Geschenk",
+    "antwort": "herd",
+    "umschreibung": "Wo in der Küche vier Kreise heiß werden",
     "schwierigkeit": 2
   },
   {
     "id": "de-0018",
-    "antwort": "igel",
-    "umschreibung": "Kleines Tier mit Stacheln, das sich bei Gefahr zu einer Kugel einrollt",
-    "schwierigkeit": 2
+    "antwort": "naht",
+    "umschreibung": "Hier geben sich zwei Stoffstücke die Hand",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0019",
-    "antwort": "ofen",
-    "umschreibung": "Heißer Kasten in der Küche, in dem Kuchen und Aufläufe gebacken werden",
-    "schwierigkeit": 2
+    "antwort": "saat",
+    "umschreibung": "Kommt heute in die Erde, wird im Sommer geerntet",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0020",
-    "antwort": "dach",
-    "umschreibung": "Oberster Teil eines Gebäudes, meistens mit Ziegeln gedeckt",
+    "antwort": "ebbe",
+    "umschreibung": "Das Meer hat sich kurz zurückgezogen",
     "schwierigkeit": 2
   },
   {
     "id": "de-0021",
-    "antwort": "elch",
-    "umschreibung": "Großer Hirsch aus Skandinavien mit breitem, schaufelförmigem Geweih",
-    "schwierigkeit": 3
+    "antwort": "hupe",
+    "umschreibung": "Der lauteste Knopf im Auto",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0022",
-    "antwort": "efeu",
-    "umschreibung": "Immergrüne Kletterpflanze, die an Hauswänden und Bäumen hochrankt",
+    "antwort": "zelt",
+    "umschreibung": "Haus für eine Nacht, gehalten von Heringen",
     "schwierigkeit": 3
   },
   {
     "id": "de-0023",
-    "antwort": "kies",
-    "umschreibung": "Kleine, runde Steinchen auf Gartenwegen und in Einfahrten",
+    "antwort": "pore",
+    "umschreibung": "Winziges Fenster in der Haut",
     "schwierigkeit": 3
   },
   {
     "id": "de-0024",
-    "antwort": "lupe",
-    "umschreibung": "Vergrößerungsglas, mit dem Detektive kleine Spuren genau untersuchen",
-    "schwierigkeit": 3
+    "antwort": "echo",
+    "umschreibung": "Antwortet in den Bergen mit deinen eigenen Worten",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0025",
-    "antwort": "wabe",
-    "umschreibung": "Sechseckige Zelle aus Wachs, in der Bienen ihren Honig lagern",
-    "schwierigkeit": 3
+    "antwort": "mast",
+    "umschreibung": "Baum ohne Blätter, an dem das Segel hängt",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0026",
-    "antwort": "tisch",
-    "umschreibung": "Möbelstück mit Platte und vier Beinen, an dem man isst",
-    "schwierigkeit": 1
+    "antwort": "anker",
+    "umschreibung": "Hält das Schiff fest und liegt dabei am Grund",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0027",
-    "antwort": "milch",
-    "umschreibung": "Weißes Getränk von der Kuh, das man ins Müsli gießt",
-    "schwierigkeit": 1
+    "antwort": "docht",
+    "umschreibung": "Brennt in der Kerze, ist aber kein Wachs",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0028",
-    "antwort": "apfel",
-    "umschreibung": "Rundes Obst, rot oder grün, das an Bäumen wächst",
-    "schwierigkeit": 1
+    "antwort": "deich",
+    "umschreibung": "Grüner Wall, der das Meer aus dem Wohnzimmer hält",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0029",
-    "antwort": "katze",
-    "umschreibung": "Haustier, das miaut, schnurrt und Mäuse jagt; das Männchen heißt Kater",
-    "schwierigkeit": 1
+    "antwort": "daune",
+    "umschreibung": "Winzige Feder, die in der Bettdecke wärmt",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0030",
-    "antwort": "vogel",
-    "umschreibung": "Tier mit Federn und Flügeln, das fliegen kann und oft singt",
-    "schwierigkeit": 1
+    "antwort": "dübel",
+    "umschreibung": "Gibt der Schraube in der Wand Halt",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0031",
-    "antwort": "stuhl",
-    "umschreibung": "Sitzmöbel mit Lehne und vier Beinen, der am Esstisch steht",
-    "schwierigkeit": 1
+    "antwort": "kelle",
+    "umschreibung": "Großer Löffel für Suppe – oder Werkzeug des Maurers",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0032",
-    "antwort": "schuh",
-    "umschreibung": "Kleidungsstück für den Fuß, mit Sohle und oft mit Schnürsenkeln",
-    "schwierigkeit": 1
+    "antwort": "zange",
+    "umschreibung": "Beißt zu, ohne Zähne – liegt im Werkzeugkasten",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0033",
-    "antwort": "fisch",
-    "umschreibung": "Tier mit Kiemen und Flossen, das im Wasser schwimmt",
-    "schwierigkeit": 1
+    "antwort": "hobel",
+    "umschreibung": "Macht Holz glatt, dabei fliegen Späne",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0034",
-    "antwort": "regen",
-    "umschreibung": "Wetter, bei dem Wasser vom Himmel fällt und man einen Schirm braucht",
-    "schwierigkeit": 1
+    "antwort": "fjord",
+    "umschreibung": "Das Meer schlängelt sich tief zwischen steile Felswände",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0035",
-    "antwort": "sonne",
-    "umschreibung": "Heller Stern am Himmel, der tagsüber scheint und uns wärmt",
-    "schwierigkeit": 1
+    "antwort": "flaum",
+    "umschreibung": "Der allererste, ganz weiche Bart",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0036",
-    "antwort": "gabel",
-    "umschreibung": "Besteckteil mit Zinken, mit dem man das Essen aufspießt",
+    "antwort": "kamin",
+    "umschreibung": "Feuerstelle im Wohnzimmer mit eigenem Schornstein",
     "schwierigkeit": 2
   },
   {
     "id": "de-0037",
-    "antwort": "hafen",
-    "umschreibung": "Ort an der Küste, an dem Schiffe anlegen und beladen werden",
-    "schwierigkeit": 2
+    "antwort": "sense",
+    "umschreibung": "Gebogene Klinge, mit der man früher Gras mähte",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0038",
-    "antwort": "zange",
-    "umschreibung": "Werkzeug mit zwei Griffen zum Greifen, Biegen und Abkneifen",
-    "schwierigkeit": 2
+    "antwort": "prise",
+    "umschreibung": "So viel Salz, wie zwischen zwei Finger passt",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0039",
-    "antwort": "birne",
-    "umschreibung": "Saftiges Obst, oben schmal und unten dick; auch eine Glühlampe heißt so",
+    "antwort": "quark",
+    "umschreibung": "Weißes aus Milch – und ein Wort für Unsinn",
     "schwierigkeit": 2
   },
   {
     "id": "de-0040",
-    "antwort": "wolke",
-    "umschreibung": "Weißes oder graues Gebilde am Himmel, aus dem Regen fallen kann",
+    "antwort": "linse",
+    "umschreibung": "Steckt in der Brille und im Eintopf",
     "schwierigkeit": 2
   },
   {
     "id": "de-0041",
-    "antwort": "tulpe",
-    "umschreibung": "Frühlingsblume mit kelchförmiger Blüte, Symbol von Istanbul und den Niederlanden",
+    "antwort": "wespe",
+    "umschreibung": "Kommt ungefragt zum Pflaumenkuchen",
     "schwierigkeit": 2
   },
   {
     "id": "de-0042",
-    "antwort": "adler",
-    "umschreibung": "Großer Greifvogel, der auf dem deutschen Wappen abgebildet ist",
+    "antwort": "nebel",
+    "umschreibung": "Eine Wolke, die sich auf den Boden gelegt hat",
     "schwierigkeit": 2
   },
   {
     "id": "de-0043",
-    "antwort": "besen",
-    "umschreibung": "Putzgerät mit langem Stiel und Borsten zum Fegen",
-    "schwierigkeit": 2
+    "antwort": "rinde",
+    "umschreibung": "Die Jacke des Baumes – auch Käse hat eine",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0044",
-    "antwort": "simit",
-    "umschreibung": "Türkischer Sesamring, den man morgens beim Straßenverkäufer kauft",
+    "antwort": "hagel",
+    "umschreibung": "Eis vom Himmel, das aufs Autodach trommelt",
     "schwierigkeit": 2
   },
   {
     "id": "de-0045",
-    "antwort": "kerze",
-    "umschreibung": "Wachsstab mit Docht, der beim Brennen Licht spendet",
+    "antwort": "leine",
+    "umschreibung": "Hält den Hund oder die nasse Wäsche",
     "schwierigkeit": 2
   },
   {
     "id": "de-0046",
-    "antwort": "eiche",
-    "umschreibung": "Mächtiger Laubbaum mit gelappten Blättern und Früchten in kleinen Hütchen",
+    "antwort": "kerbe",
+    "umschreibung": "Einschnitt im Holz – man haut gern in dieselbe",
     "schwierigkeit": 3
   },
   {
     "id": "de-0047",
-    "antwort": "dachs",
-    "umschreibung": "Wildtier mit schwarz-weiß gestreiftem Kopf, das in einem unterirdischen Bau lebt",
-    "schwierigkeit": 3
+    "antwort": "motte",
+    "umschreibung": "Frisst Löcher in den Lieblingspullover",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0048",
-    "antwort": "falke",
-    "umschreibung": "Schnellster Greifvogel der Welt, der im Sturzflug über 300 km/h erreicht",
+    "antwort": "delle",
+    "umschreibung": "Kleine Vertiefung im Blech nach dem Einparken",
     "schwierigkeit": 3
   },
   {
     "id": "de-0049",
-    "antwort": "lachs",
-    "umschreibung": "Rosafarbener Speisefisch, der zum Laichen flussaufwärts schwimmt",
+    "antwort": "radar",
+    "umschreibung": "Sieht mit Funkwellen, was das Auge nicht sieht",
     "schwierigkeit": 3
   },
   {
     "id": "de-0050",
-    "antwort": "kelle",
-    "umschreibung": "Großer Schöpflöffel, mit dem man Suppe aus dem Topf auf die Teller füllt",
+    "antwort": "spule",
+    "umschreibung": "Hier wickelt die Nähmaschine ihren Faden auf",
     "schwierigkeit": 3
   },
   {
     "id": "de-0051",
-    "antwort": "banane",
-    "umschreibung": "Gelbe, krumme Frucht, die man vor dem Essen schält",
-    "schwierigkeit": 1
+    "antwort": "wecker",
+    "umschreibung": "Klingelt, bevor man will",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0052",
-    "antwort": "tomate",
-    "umschreibung": "Rotes Gemüse, aus dem man Ketchup und Soße macht",
-    "schwierigkeit": 1
+    "antwort": "lawine",
+    "umschreibung": "Schnee, der es sehr eilig hat, ins Tal zu kommen",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0053",
-    "antwort": "lehrer",
-    "umschreibung": "Beruf: unterrichtet Kinder in der Schule und gibt Noten",
-    "schwierigkeit": 1
+    "antwort": "vulkan",
+    "umschreibung": "Berg mit Sodbrennen",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0054",
-    "antwort": "garten",
-    "umschreibung": "Grünes Stück Land am Haus mit Rasen, Blumen und Beeten",
-    "schwierigkeit": 1
+    "antwort": "mörser",
+    "umschreibung": "Steinschale mit Stößel, darin werden Gewürze zerstampft",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0055",
-    "antwort": "schule",
-    "umschreibung": "Ort, an dem Kinder lesen, schreiben und rechnen lernen",
-    "schwierigkeit": 1
+    "antwort": "schaum",
+    "umschreibung": "Weiße Krone auf dem Cappuccino",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0056",
-    "antwort": "kissen",
-    "umschreibung": "Weiches Polster, auf das man nachts im Bett den Kopf legt",
-    "schwierigkeit": 1
+    "antwort": "wimper",
+    "umschreibung": "Haar, das man für einen Wunsch wegpustet",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0057",
-    "antwort": "zucker",
-    "umschreibung": "Weißes, süßes Pulver für Kaffee, Tee und Kuchen",
-    "schwierigkeit": 1
+    "antwort": "schote",
+    "umschreibung": "Grüne Hülle, in der Erbsen wohnen",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0058",
-    "antwort": "butter",
-    "umschreibung": "Gelbes Streichfett aus Sahne, das man aufs Brot schmiert",
-    "schwierigkeit": 1
+    "antwort": "knoten",
+    "umschreibung": "Seeleute kennen viele, Schnürsenkel meist nur einen",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0059",
-    "antwort": "teller",
-    "umschreibung": "Flaches Geschirrteil, auf dem das Essen serviert wird",
-    "schwierigkeit": 1
+    "antwort": "schilf",
+    "umschreibung": "Hohes Gras am Ufer, das im Wind rauscht",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0060",
-    "antwort": "winter",
-    "umschreibung": "Kalte Jahreszeit mit Schnee, Frost und kurzen Tagen",
-    "schwierigkeit": 1
+    "antwort": "ventil",
+    "umschreibung": "Lässt Luft in den Reifen, aber nicht wieder raus",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0061",
-    "antwort": "kürbis",
-    "umschreibung": "Großes, orangefarbenes Gemüse, das man zu Halloween aushöhlt",
+    "antwort": "kaktus",
+    "umschreibung": "Pflanze, die man lieber nicht umarmt",
     "schwierigkeit": 2
   },
   {
     "id": "de-0062",
-    "antwort": "pinsel",
-    "umschreibung": "Werkzeug mit Borsten zum Malen von Bildern oder Streichen von Wänden",
-    "schwierigkeit": 2
+    "antwort": "schere",
+    "umschreibung": "Schlägt Papier, verliert aber gegen Stein",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0063",
-    "antwort": "leiter",
-    "umschreibung": "Gerät mit Sprossen, auf das man steigt, um hoch hinaufzukommen",
+    "antwort": "krümel",
+    "umschreibung": "Bleibt nach dem Keks im Bett zurück",
     "schwierigkeit": 2
   },
   {
     "id": "de-0064",
-    "antwort": "spinat",
-    "umschreibung": "Grünes Blattgemüse, das Popeye angeblich so stark macht",
+    "antwort": "hummel",
+    "umschreibung": "Pelziger Brummer zwischen den Blüten",
     "schwierigkeit": 2
   },
   {
     "id": "de-0065",
-    "antwort": "strand",
-    "umschreibung": "Sandiger Uferbereich am Meer, an dem man im Urlaub in der Sonne liegt",
-    "schwierigkeit": 2
+    "antwort": "reling",
+    "umschreibung": "Geländer an Deck, an dem man sich festhält",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0066",
-    "antwort": "dusche",
-    "umschreibung": "Waschplatz im Bad, an dem das Wasser von oben auf einen herabprasselt",
+    "antwort": "ziegel",
+    "umschreibung": "Roter Baustein, oft in Reihen auf dem Dach",
     "schwierigkeit": 2
   },
   {
     "id": "de-0067",
-    "antwort": "bäcker",
-    "umschreibung": "Handwerker, der frühmorgens Brötchen, Brezeln und Brot herstellt",
+    "antwort": "sattel",
+    "umschreibung": "Sitzplatz auf Pferd und Fahrrad",
     "schwierigkeit": 2
   },
   {
     "id": "de-0068",
-    "antwort": "brille",
-    "umschreibung": "Gestell mit zwei Gläsern auf der Nase, damit man besser sieht",
-    "schwierigkeit": 2
+    "antwort": "tacker",
+    "umschreibung": "Drückt kleine Metallklammern durch einen Papierstapel",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0069",
-    "antwort": "wecker",
-    "umschreibung": "Gerät, das morgens klingelt, damit man rechtzeitig aufsteht",
+    "antwort": "quelle",
+    "umschreibung": "Hier beginnt jeder Fluss sein Leben",
     "schwierigkeit": 2
   },
   {
     "id": "de-0070",
-    "antwort": "hammer",
-    "umschreibung": "Werkzeug, mit dem man Nägel in die Wand schlägt",
+    "antwort": "pinsel",
+    "umschreibung": "Malt nur, wenn man ihn vorher eintaucht",
     "schwierigkeit": 2
   },
   {
     "id": "de-0071",
-    "antwort": "dattel",
-    "umschreibung": "Süße, klebrige Frucht der Palme aus Nordafrika und Arabien",
+    "antwort": "kachel",
+    "umschreibung": "Glatte Platte an der Badezimmerwand",
     "schwierigkeit": 3
   },
   {
     "id": "de-0072",
-    "antwort": "marder",
-    "umschreibung": "Kleines Raubtier, das nachts gern Kabel in Autos anknabbert",
+    "antwort": "dünger",
+    "umschreibung": "Kraftfutter für Pflanzen",
     "schwierigkeit": 3
   },
   {
     "id": "de-0073",
-    "antwort": "quitte",
-    "umschreibung": "Gelbe, harte Frucht, die man roh kaum isst, aber zu Gelee kocht",
+    "antwort": "fackel",
+    "umschreibung": "Feuer am Stiel",
     "schwierigkeit": 3
   },
   {
     "id": "de-0074",
-    "antwort": "reling",
-    "umschreibung": "Schutzgeländer am Rand eines Schiffsdecks, an dem man sich festhält",
-    "schwierigkeit": 3
+    "antwort": "kürbis",
+    "umschreibung": "Bekommt im Oktober ein geschnitztes Gesicht",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0075",
-    "antwort": "hering",
-    "umschreibung": "Silbriger Fisch aus der Nordsee, oft sauer eingelegt als Rollmops",
+    "antwort": "ingwer",
+    "umschreibung": "Scharfe Knolle, im Tee gegen Erkältung",
     "schwierigkeit": 3
   },
   {
     "id": "de-0076",
-    "antwort": "fenster",
-    "umschreibung": "Glasöffnung in der Wand, durch die Licht ins Zimmer fällt",
-    "schwierigkeit": 1
+    "antwort": "kompass",
+    "umschreibung": "Zeigt stur nach Norden, egal wohin man geht",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0077",
-    "antwort": "zwiebel",
-    "umschreibung": "Gemüse, das beim Schneiden die Augen tränen lässt",
-    "schwierigkeit": 1
+    "antwort": "trüffel",
+    "umschreibung": "Edler Pilz, den Hunde unter der Erde erschnüffeln",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0078",
-    "antwort": "polizei",
-    "umschreibung": "Behörde mit Streifenwagen, die man unter der Nummer 110 anruft",
-    "schwierigkeit": 1
+    "antwort": "zwiebel",
+    "umschreibung": "Bringt dich zum Weinen, ohne dass du traurig bist",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0079",
-    "antwort": "teppich",
-    "umschreibung": "Gewebter Bodenbelag, der im Wohnzimmer auf dem Boden liegt",
-    "schwierigkeit": 1
+    "antwort": "spiegel",
+    "umschreibung": "Zeigt dich, aber seitenverkehrt",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0080",
-    "antwort": "flasche",
-    "umschreibung": "Gefäß aus Glas oder Plastik mit engem Hals für Getränke",
-    "schwierigkeit": 1
+    "antwort": "brosche",
+    "umschreibung": "Schmucknadel an Omas Jackenkragen",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0081",
-    "antwort": "fahrrad",
-    "umschreibung": "Gestell mit zwei Reifen, Pedalen, Kette und Klingel, das man mit Muskelkraft antreibt",
-    "schwierigkeit": 1
+    "antwort": "strudel",
+    "umschreibung": "Wirbel im Fluss – oder Apfelgebäck aus Wien",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0082",
-    "antwort": "elefant",
-    "umschreibung": "Riesiges graues Tier mit Rüssel und großen Ohren",
-    "schwierigkeit": 1
+    "antwort": "walnuss",
+    "umschreibung": "Sieht innen aus wie ein kleines Gehirn",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0083",
-    "antwort": "familie",
-    "umschreibung": "Eltern und Kinder zusammen, die oft unter einem Dach leben",
-    "schwierigkeit": 1
+    "antwort": "gewölbe",
+    "umschreibung": "Gemauerte Decke in Bogenform, etwa im Weinkeller",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0084",
-    "antwort": "giraffe",
-    "umschreibung": "Afrikanisches Tier mit extrem langem Hals und braunen Flecken",
-    "schwierigkeit": 1
+    "antwort": "seufzer",
+    "umschreibung": "Hörbares Ausatmen, wenn etwas schwerfällt",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0085",
-    "antwort": "telefon",
-    "umschreibung": "Gerät mit Hörer, über das man mit Menschen in der Ferne spricht",
-    "schwierigkeit": 1
+    "antwort": "schwamm",
+    "umschreibung": "Saugt alles auf – bis man ihn drückt",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0086",
-    "antwort": "schrank",
-    "umschreibung": "Großes Möbelstück mit Türen, in dem man Kleidung aufbewahrt",
+    "antwort": "muschel",
+    "umschreibung": "Am Ohr hört man darin das Meer rauschen",
     "schwierigkeit": 2
   },
   {
     "id": "de-0087",
-    "antwort": "kellner",
-    "umschreibung": "Bedient im Restaurant die Gäste und bringt Essen und Getränke",
+    "antwort": "stempel",
+    "umschreibung": "Hinterlässt im Pass einen Abdruck an der Grenze",
     "schwierigkeit": 2
   },
   {
     "id": "de-0088",
-    "antwort": "muschel",
-    "umschreibung": "Harte Schale aus dem Meer, die man am Strand sammelt",
+    "antwort": "sanduhr",
+    "umschreibung": "Misst die Zeit mit rieselnden Körnern",
     "schwierigkeit": 2
   },
   {
     "id": "de-0089",
-    "antwort": "gitarre",
-    "umschreibung": "Saiteninstrument mit sechs Saiten, das man gern am Lagerfeuer spielt",
+    "antwort": "ohrwurm",
+    "umschreibung": "Lied, das nicht mehr aus dem Kopf will",
     "schwierigkeit": 2
   },
   {
     "id": "de-0090",
-    "antwort": "joghurt",
-    "umschreibung": "Säuerliches Milchprodukt, in der Türkei auch Grundlage für Ayran und Cacık",
+    "antwort": "gardine",
+    "umschreibung": "Hängt vorm Fenster, damit niemand hereinschaut",
     "schwierigkeit": 2
   },
   {
     "id": "de-0091",
-    "antwort": "schwamm",
-    "umschreibung": "Weiches, saugfähiges Ding zum Abwaschen von Geschirr",
-    "schwierigkeit": 2
-  },
-  {
-    "id": "de-0092",
-    "antwort": "baklava",
-    "umschreibung": "Süßes Blätterteiggebäck mit Pistazien und Sirup aus der Türkei",
-    "schwierigkeit": 2
-  },
-  {
-    "id": "de-0093",
-    "antwort": "spiegel",
-    "umschreibung": "Glatte Glasfläche, in der man sich selbst sehen kann",
-    "schwierigkeit": 2
-  },
-  {
-    "id": "de-0094",
-    "antwort": "trommel",
-    "umschreibung": "Schlaginstrument, auf das man mit Stöcken oder Händen schlägt",
-    "schwierigkeit": 2
-  },
-  {
-    "id": "de-0095",
-    "antwort": "kompass",
-    "umschreibung": "Gerät mit einer Nadel, die immer nach Norden zeigt",
-    "schwierigkeit": 2
-  },
-  {
-    "id": "de-0096",
-    "antwort": "pelikan",
-    "umschreibung": "Großer Wasservogel mit dehnbarem Kehlsack unter dem Schnabel",
+    "antwort": "teppich",
+    "umschreibung": "Darunter kehrt man, was keiner sehen soll",
     "schwierigkeit": 3
   },
   {
+    "id": "de-0092",
+    "antwort": "zahnrad",
+    "umschreibung": "Greift ins Nächste und dreht es mit – im Uhrwerk",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "de-0093",
+    "antwort": "hydrant",
+    "umschreibung": "Wasseranschluss für die Feuerwehr am Straßenrand",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "de-0094",
+    "antwort": "antenne",
+    "umschreibung": "Das Ohr des Radios auf dem Dach",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "de-0095",
+    "antwort": "kamille",
+    "umschreibung": "Weiß-gelbes Blümchen, als Tee gegen Bauchweh",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "de-0096",
+    "antwort": "lakritz",
+    "umschreibung": "Schwarze Süßigkeit: Man liebt sie oder hasst sie",
+    "schwierigkeit": 2
+  },
+  {
     "id": "de-0097",
-    "antwort": "oregano",
-    "umschreibung": "Würzkraut, das typisch auf Pizza und in griechischem Salat landet",
+    "antwort": "vanille",
+    "umschreibung": "Schwarze Schote, die nach Pudding schmeckt",
     "schwierigkeit": 3
   },
   {
     "id": "de-0098",
-    "antwort": "schakal",
-    "umschreibung": "Hundeartiges Raubtier aus Afrika und Asien, ähnlich einem kleinen Wolf",
+    "antwort": "holzweg",
+    "umschreibung": "Wer sich irrt, befindet sich auf diesem Pfad",
     "schwierigkeit": 3
   },
   {
     "id": "de-0099",
-    "antwort": "lametta",
-    "umschreibung": "Glitzernde Silberfäden, die man an den Weihnachtsbaum hängt",
-    "schwierigkeit": 3
+    "antwort": "kreisel",
+    "umschreibung": "Dreht sich auf einer Spitze, bis er umkippt",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0100",
-    "antwort": "kolibri",
-    "umschreibung": "Winziger, bunter Vogel, der in der Luft stehen kann und Nektar trinkt",
-    "schwierigkeit": 3
+    "antwort": "drachen",
+    "umschreibung": "Steigt im Herbstwind an einer langen Schnur",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0101",
-    "antwort": "erdbeere",
-    "umschreibung": "Rote, süße Frucht mit kleinen Kernen außen, die im Frühsommer reift",
-    "schwierigkeit": 1
+    "antwort": "gezeiten",
+    "umschreibung": "Der Mond zieht, das Meer folgt zweimal am Tag",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0102",
-    "antwort": "flugzeug",
-    "umschreibung": "Großes Verkehrsmittel mit Tragflächen und Triebwerken, das hoch über den Wolken reist",
-    "schwierigkeit": 1
+    "antwort": "trichter",
+    "umschreibung": "Oben weit, unten eng – damit nichts danebengeht",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0103",
-    "antwort": "zahnarzt",
-    "umschreibung": "Mediziner, der Karies behandelt, bohrt und Füllungen macht",
-    "schwierigkeit": 1
+    "antwort": "schnabel",
+    "umschreibung": "Mund aus Horn, ganz ohne Zähne",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0104",
-    "antwort": "frühling",
-    "umschreibung": "Jahreszeit nach dem Winter, in der die Blumen wieder blühen",
-    "schwierigkeit": 1
+    "antwort": "maulwurf",
+    "umschreibung": "Baut Hügel im Rasen und sieht dabei kaum etwas",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0105",
-    "antwort": "computer",
-    "umschreibung": "Elektronischer Rechner mit Bildschirm, Tastatur und Maus, oft unter dem Schreibtisch",
-    "schwierigkeit": 1
+    "antwort": "schaukel",
+    "umschreibung": "Hin und her im Garten, bis der Bauch kribbelt",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0106",
-    "antwort": "geschenk",
-    "umschreibung": "Etwas, das man zum Geburtstag eingepackt überreicht bekommt",
-    "schwierigkeit": 1
+    "antwort": "gewitter",
+    "umschreibung": "Wenn der Himmel blitzt und grollt",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0107",
-    "antwort": "schaukel",
-    "umschreibung": "Sitz an Seilen oder Ketten auf dem Spielplatz, der hin und her schwingt",
-    "schwierigkeit": 1
+    "antwort": "staudamm",
+    "umschreibung": "Mauer, hinter der ein ganzer See wartet",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0108",
-    "antwort": "mittwoch",
-    "umschreibung": "Der Tag, der nach Dienstag und vor Donnerstag kommt",
-    "schwierigkeit": 1
+    "antwort": "rucksack",
+    "umschreibung": "Tasche mit zwei Trägern für Wanderer und Schüler",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0109",
-    "antwort": "kalender",
-    "umschreibung": "Übersicht aller Tage, Wochen und Monate eines Jahres, oft an der Wand",
-    "schwierigkeit": 1
+    "antwort": "tastatur",
+    "umschreibung": "Hier tippt man, ganz ohne Stift",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0110",
-    "antwort": "rucksack",
-    "umschreibung": "Tasche mit zwei Trägern, die man auf dem Rücken trägt",
-    "schwierigkeit": 1
+    "antwort": "batterie",
+    "umschreibung": "Kleines Kraftpaket für die Fernbedienung",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0111",
-    "antwort": "maulwurf",
-    "umschreibung": "Fast blindes Tier, das unterirdisch gräbt und Erdhügel aufwirft",
-    "schwierigkeit": 2
+    "antwort": "trompete",
+    "umschreibung": "Blech, das man küsst, damit es laut wird",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0112",
-    "antwort": "lavendel",
-    "umschreibung": "Lila blühende Duftpflanze, typisch für die Provence",
-    "schwierigkeit": 2
+    "antwort": "eselsohr",
+    "umschreibung": "Umgeknickte Ecke einer Buchseite, nach einem Tier benannt",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0113",
-    "antwort": "pistazie",
-    "umschreibung": "Grüne Nuss aus Gaziantep, die in Baklava steckt",
-    "schwierigkeit": 2
+    "antwort": "nadelöhr",
+    "umschreibung": "Winziges Loch, durch das der Faden muss",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0114",
-    "antwort": "schnecke",
-    "umschreibung": "Langsames Tier, das sein Haus auf dem Rücken trägt",
-    "schwierigkeit": 2
+    "antwort": "marzipan",
+    "umschreibung": "Süße Mandelmasse, gern als Glücksschweinchen geformt",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0115",
-    "antwort": "tischler",
-    "umschreibung": "Handwerker, der Möbel und Fenster aus Holz baut",
-    "schwierigkeit": 2
+    "antwort": "gelatine",
+    "umschreibung": "Lässt Gummibärchen wackeln",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0116",
-    "antwort": "gewitter",
-    "umschreibung": "Sturm mit Blitz, Donner und starkem Regen, meist im Sommer",
+    "antwort": "schaufel",
+    "umschreibung": "Breites Werkzeug für Schnee, Sand und Erde",
     "schwierigkeit": 2
   },
   {
     "id": "de-0117",
-    "antwort": "kastanie",
-    "umschreibung": "Glänzende braune Frucht aus stacheliger Hülle, die Kinder im Herbst sammeln",
+    "antwort": "hufeisen",
+    "umschreibung": "Hängt als Glücksbringer über der Tür",
     "schwierigkeit": 2
   },
   {
     "id": "de-0118",
-    "antwort": "flamingo",
-    "umschreibung": "Rosafarbener Vogel, der oft auf einem Bein im Wasser steht",
+    "antwort": "schnecke",
+    "umschreibung": "Trägt ihr Haus immer bei sich",
     "schwierigkeit": 2
   },
   {
     "id": "de-0119",
-    "antwort": "postbote",
-    "umschreibung": "Bringt täglich Briefe und Pakete an die Haustür",
-    "schwierigkeit": 2
+    "antwort": "schwalbe",
+    "umschreibung": "Eine allein macht noch keinen Sommer",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0120",
-    "antwort": "erdkunde",
-    "umschreibung": "Schulfach über Länder, Flüsse, Gebirge und Klima der Welt",
+    "antwort": "erdbeben",
+    "umschreibung": "Wenn der Boden unter den Füßen zittert",
     "schwierigkeit": 2
   },
   {
     "id": "de-0121",
-    "antwort": "kardamom",
-    "umschreibung": "Grüne Gewürzkapseln, die in arabischem Kaffee und in Gebäck landen",
-    "schwierigkeit": 3
+    "antwort": "kreuzung",
+    "umschreibung": "Hier treffen sich Straßen und warten auf Grün",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0122",
-    "antwort": "schleuse",
-    "umschreibung": "Bauwerk am Kanal, das Schiffe auf ein anderes Wasserniveau hebt",
+    "antwort": "schimmel",
+    "umschreibung": "Pelz auf altem Brot – oder ein weißes Pferd",
     "schwierigkeit": 3
   },
   {
     "id": "de-0123",
-    "antwort": "hufeisen",
-    "umschreibung": "U-förmiges Metallteil, das ein Schmied an Pferde nagelt; gilt als Glücksbringer",
+    "antwort": "fallobst",
+    "umschreibung": "Äpfel, die nicht auf die Ernte warten wollten",
     "schwierigkeit": 3
   },
   {
     "id": "de-0124",
-    "antwort": "wühlmaus",
-    "umschreibung": "Kleines Nagetier, das im Garten Wurzeln und Blumenzwiebeln anfrisst",
-    "schwierigkeit": 3
+    "antwort": "geländer",
+    "umschreibung": "Daran hält man sich auf der Treppe fest",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0125",
-    "antwort": "eisvogel",
-    "umschreibung": "Kleiner, leuchtend blau-oranger Flieger am Bach, der kopfüber nach Fischen taucht",
+    "antwort": "souvenir",
+    "umschreibung": "Mitbringsel, das an den Urlaub erinnert",
     "schwierigkeit": 3
   },
   {
     "id": "de-0126",
-    "antwort": "kartoffel",
-    "umschreibung": "Knolle aus der Erde, aus der man Pommes und Püree macht",
-    "schwierigkeit": 1
+    "antwort": "gletscher",
+    "umschreibung": "Ein Fluss aus Eis, der langsam talwärts kriecht",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0127",
-    "antwort": "bleistift",
-    "umschreibung": "Schreibgerät aus Holz mit grauer Mine, das man anspitzt",
-    "schwierigkeit": 1
-  },
-  {
-    "id": "de-0128",
     "antwort": "schlüssel",
-    "umschreibung": "Kleines Metallteil am Bund, mit dem man die Haustür öffnet und sperrt",
-    "schwierigkeit": 1
-  },
-  {
-    "id": "de-0129",
-    "antwort": "fernseher",
-    "umschreibung": "Gerät im Wohnzimmer, auf dem man Filme, Nachrichten und Fußball schaut",
-    "schwierigkeit": 1
-  },
-  {
-    "id": "de-0130",
-    "antwort": "feuerwehr",
-    "umschreibung": "Rettet bei Bränden, kommt mit roten Wagen und Blaulicht, Notruf 112",
-    "schwierigkeit": 1
-  },
-  {
-    "id": "de-0131",
-    "antwort": "lastwagen",
-    "umschreibung": "Großes Fahrzeug, das Waren über die Autobahn transportiert",
-    "schwierigkeit": 1
-  },
-  {
-    "id": "de-0132",
-    "antwort": "spaghetti",
-    "umschreibung": "Lange, dünne Nudeln, die man mit der Gabel aufwickelt",
-    "schwierigkeit": 1
-  },
-  {
-    "id": "de-0133",
-    "antwort": "schwester",
-    "umschreibung": "Mädchen oder Frau, die dieselben Eltern hat wie man selbst",
-    "schwierigkeit": 1
-  },
-  {
-    "id": "de-0134",
-    "antwort": "zahnpasta",
-    "umschreibung": "Minzige Creme aus der Tube, die man beim Putzen im Mund aufschäumt",
-    "schwierigkeit": 1
-  },
-  {
-    "id": "de-0135",
-    "antwort": "flughafen",
-    "umschreibung": "Ort mit Start- und Landebahnen, Terminals und Gepäckbändern",
-    "schwierigkeit": 1
-  },
-  {
-    "id": "de-0136",
-    "antwort": "mandarine",
-    "umschreibung": "Kleine, leicht schälbare Zitrusfrucht, beliebt in der Weihnachtszeit",
+    "umschreibung": "Klein und gezackt, öffnet aber jede passende Tür",
     "schwierigkeit": 2
   },
   {
+    "id": "de-0128",
+    "antwort": "marmelade",
+    "umschreibung": "Obst im Glas, das aufs Brötchen gestrichen wird",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "de-0129",
+    "antwort": "dachboden",
+    "umschreibung": "Ganz oben im Haus, voller vergessener Kisten",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "de-0130",
+    "antwort": "fingerhut",
+    "umschreibung": "Metallkappe, die beim Nähen vor Stichen schützt",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "de-0131",
+    "antwort": "zaunpfahl",
+    "umschreibung": "Mit ihm winkt man, wenn ein Tipp zu deutlich ist",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "de-0132",
+    "antwort": "dachrinne",
+    "umschreibung": "Halbe Röhre am Hausrand, fängt den Regen auf",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "de-0133",
+    "antwort": "feuerzeug",
+    "umschreibung": "Ein Daumendreh, und schon brennt es",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "de-0134",
+    "antwort": "gänsehaut",
+    "umschreibung": "Bekommt man bei Kälte – oder bei einem schönen Lied",
+    "schwierigkeit": 2
+  },
+  {
+    "id": "de-0135",
+    "antwort": "sternbild",
+    "umschreibung": "Malen nach Zahlen am Nachthimmel, etwa der Große Wagen",
+    "schwierigkeit": 3
+  },
+  {
+    "id": "de-0136",
+    "antwort": "treibsand",
+    "umschreibung": "Boden, der dich verschluckt, je mehr du zappelst",
+    "schwierigkeit": 3
+  },
+  {
     "id": "de-0137",
-    "antwort": "aubergine",
-    "umschreibung": "Lila Gemüse mit glänzender Schale, in der Türkei gefüllt als Karnıyarık",
+    "antwort": "pantoffel",
+    "umschreibung": "Hausschuh, in den man morgens schlüpft",
     "schwierigkeit": 2
   },
   {
     "id": "de-0138",
-    "antwort": "regenwurm",
-    "umschreibung": "Langes, rosa Bodentier ohne Beine, das die Erde lockert und Amseln schmeckt",
-    "schwierigkeit": 2
+    "antwort": "schublade",
+    "umschreibung": "Fach zum Ziehen – man steckt auch Menschen hinein",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0139",
-    "antwort": "trampolin",
-    "umschreibung": "Gespanntes Sprungtuch im Garten, auf dem Kinder hoch hüpfen",
-    "schwierigkeit": 2
+    "antwort": "sauerteig",
+    "umschreibung": "Gärende Grundlage für dunkles Brot",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0140",
-    "antwort": "schublade",
-    "umschreibung": "Herausziehbares Fach in einem Schrank oder einer Kommode",
-    "schwierigkeit": 2
+    "antwort": "zimtstern",
+    "umschreibung": "Gebäck mit fünf Zacken und weißer Glasur",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0141",
-    "antwort": "kakerlake",
-    "umschreibung": "Lästiges braunes Insekt, das nachts durch schmutzige Küchen huscht",
+    "antwort": "windmühle",
+    "umschreibung": "Holländisches Wahrzeichen mit vier Flügeln",
     "schwierigkeit": 2
   },
   {
     "id": "de-0142",
-    "antwort": "feuerzeug",
-    "umschreibung": "Kleines Gerät, mit dem man eine Flamme für Kerzen oder Grill macht",
-    "schwierigkeit": 2
+    "antwort": "wegweiser",
+    "umschreibung": "Steht an der Abzweigung und kennt die Richtung",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0143",
-    "antwort": "dachboden",
-    "umschreibung": "Oberster Raum im Haus direkt unter den Ziegeln, voller alter Kisten",
+    "antwort": "sackgasse",
+    "umschreibung": "Straße, die dich zum Umdrehen zwingt",
     "schwierigkeit": 2
   },
   {
     "id": "de-0144",
-    "antwort": "bauernhof",
-    "umschreibung": "Landwirtschaftlicher Betrieb mit Kühen, Hühnern, Scheune und Traktor",
+    "antwort": "fahrstuhl",
+    "umschreibung": "Kleiner Raum, der Stockwerke überspringt",
     "schwierigkeit": 2
   },
   {
     "id": "de-0145",
-    "antwort": "eiswürfel",
-    "umschreibung": "Gefrorene kleine Klötzchen, die Getränke im Sommer kühlen",
-    "schwierigkeit": 2
-  },
-  {
-    "id": "de-0146",
-    "antwort": "rhabarber",
-    "umschreibung": "Saures rotes Stangengemüse, das man trotzdem gern als Kuchen oder Kompott isst",
+    "antwort": "duschkopf",
+    "umschreibung": "Brause, aus der morgens das Wasser prasselt",
     "schwierigkeit": 3
   },
   {
+    "id": "de-0146",
+    "antwort": "kopfhörer",
+    "umschreibung": "Musik nur für dich, direkt auf die Ohren",
+    "schwierigkeit": 2
+  },
+  {
     "id": "de-0147",
-    "antwort": "steinbock",
-    "umschreibung": "Kletternde Wildziege der Alpen mit großen, gebogenen Hörnern",
+    "antwort": "sturmflut",
+    "umschreibung": "Wenn Wind das Meer übers Ufer drückt",
     "schwierigkeit": 3
   },
   {
     "id": "de-0148",
-    "antwort": "mistkäfer",
-    "umschreibung": "Insekt, das Kugeln aus Tierdung vor sich herrollt",
+    "antwort": "hagebutte",
+    "umschreibung": "Rote Frucht der Wildrose, innen kratziges Juckpulver",
     "schwierigkeit": 3
   },
   {
     "id": "de-0149",
-    "antwort": "bernstein",
-    "umschreibung": "Versteinertes Baumharz, oft mit eingeschlossenen Insekten, das man an der Ostsee findet",
-    "schwierigkeit": 3
+    "antwort": "mikroskop",
+    "umschreibung": "Zeigt eine Welt, die zu klein fürs Auge ist",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0150",
-    "antwort": "sauerteig",
-    "umschreibung": "Gärende Mehl-Wasser-Mischung, mit der Bäcker Roggenbrot ohne Hefe lockern",
-    "schwierigkeit": 3
+    "antwort": "regenwurm",
+    "umschreibung": "Gräbt den Garten um, ganz ohne Spaten",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0151",
-    "antwort": "schokolade",
-    "umschreibung": "Süßigkeit aus Kakao, die es als Tafel oder Riegel gibt",
-    "schwierigkeit": 1
+    "antwort": "leuchtturm",
+    "umschreibung": "Steht am Meer und zwinkert nachts den Schiffen zu",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0152",
-    "antwort": "geburtstag",
-    "umschreibung": "Jährliches Fest einer Person mit Kuchen, Kerzen und Geschenken",
-    "schwierigkeit": 1
+    "antwort": "hängematte",
+    "umschreibung": "Ein Bett, aufgespannt zwischen zwei Bäumen",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0153",
     "antwort": "regenbogen",
-    "umschreibung": "Bunte Farbstreifen am Himmel, wenn nach einem Schauer die Sonne scheint",
-    "schwierigkeit": 1
+    "umschreibung": "Brücke aus sieben Farben nach dem Schauer",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0154",
-    "antwort": "tankstelle",
-    "umschreibung": "Ort, an dem man Benzin oder Diesel fürs Auto nachfüllt",
-    "schwierigkeit": 1
+    "antwort": "kaulquappe",
+    "umschreibung": "Schwimmt erst mit Schwanz, quakt später im Teich",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0155",
-    "antwort": "zahnbürste",
-    "umschreibung": "Kleiner Stiel mit Borsten, mit dem man morgens und abends das Gebiss putzt",
-    "schwierigkeit": 1
+    "antwort": "polarlicht",
+    "umschreibung": "Grüne Vorhänge am Himmel im hohen Norden",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0156",
-    "antwort": "briefmarke",
-    "umschreibung": "Kleiner Aufkleber, den man auf einen Umschlag klebt, damit die Post ihn befördert",
-    "schwierigkeit": 1
+    "antwort": "kopfkissen",
+    "umschreibung": "Fängt jede Nacht deine Träume auf",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0157",
-    "antwort": "schwimmbad",
-    "umschreibung": "Gebäude oder Anlage mit großen Becken, in denen man seine Bahnen zieht",
-    "schwierigkeit": 1
+    "antwort": "lagerfeuer",
+    "umschreibung": "Knistert beim Zelten, darüber brät man Stockbrot",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0158",
-    "antwort": "wasserhahn",
-    "umschreibung": "Armatur am Waschbecken, die man aufdreht, damit es fließt",
-    "schwierigkeit": 1
+    "antwort": "leitplanke",
+    "umschreibung": "Metallband an der Autobahn, das keiner berühren will",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0159",
-    "antwort": "schneemann",
-    "umschreibung": "Figur aus drei Kugeln mit Karottennase, die Kinder im Winter bauen",
-    "schwierigkeit": 1
+    "antwort": "rolltreppe",
+    "umschreibung": "Stufen, die dich von selbst nach oben tragen",
+    "schwierigkeit": 2
   },
   {
     "id": "de-0160",
-    "antwort": "abendessen",
-    "umschreibung": "Letzte Mahlzeit des Tages, nach der Arbeit und vor dem Schlafengehen",
-    "schwierigkeit": 1
+    "antwort": "wasserhahn",
+    "umschreibung": "Hat kein Gefieder und kräht nie, tropft aber",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0161",
-    "antwort": "leuchtturm",
-    "umschreibung": "Hohes Bauwerk an der Küste, dessen kreisendes Licht Schiffe nachts warnt",
+    "antwort": "tankstelle",
+    "umschreibung": "Hier trinkt das Auto",
     "schwierigkeit": 2
   },
   {
     "id": "de-0162",
-    "antwort": "bademantel",
-    "umschreibung": "Flauschiger Morgenrock, den man nach dem Duschen oder in der Sauna trägt",
+    "antwort": "kofferraum",
+    "umschreibung": "Hinten im Auto, wo das Urlaubsgepäck mitfährt",
     "schwierigkeit": 2
   },
   {
     "id": "de-0163",
-    "antwort": "zahnspange",
-    "umschreibung": "Draht und Klammern im Mund, die beim Kieferorthopäden Fehlstellungen korrigieren",
-    "schwierigkeit": 2
+    "antwort": "briefmarke",
+    "umschreibung": "Kleines Bild mit Zackenrand, das Post auf Reisen schickt",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0164",
-    "antwort": "hängematte",
-    "umschreibung": "Zwischen zwei Bäumen gespanntes Netz zum Schaukeln und Ausruhen",
-    "schwierigkeit": 2
+    "antwort": "blumenkohl",
+    "umschreibung": "Weißes Gemüse, das trotz seines Namens nie blüht",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0165",
-    "antwort": "liegestuhl",
-    "umschreibung": "Klappbarer Sitz am Strand oder Pool, in dem man sich sonnt",
+    "antwort": "grashüpfer",
+    "umschreibung": "Grüner Weitspringer, der auf der Wiese zirpt",
     "schwierigkeit": 2
   },
   {
     "id": "de-0166",
-    "antwort": "bügeleisen",
-    "umschreibung": "Heißes Haushaltsgerät, das Falten aus Hemden und Hosen entfernt",
+    "antwort": "bratpfanne",
+    "umschreibung": "Darin brutzeln sonntags die Spiegeleier",
     "schwierigkeit": 2
   },
   {
     "id": "de-0167",
-    "antwort": "elektriker",
-    "umschreibung": "Handwerker, der Steckdosen, Lampen und Stromkabel installiert",
-    "schwierigkeit": 2
+    "antwort": "kochlöffel",
+    "umschreibung": "Hölzerner Rührer im Suppentopf",
+    "schwierigkeit": 3
   },
   {
     "id": "de-0168",
-    "antwort": "basketball",
-    "umschreibung": "Mannschaftssport, bei dem man eine orange Kugel durch einen hohen Korb wirft",
+    "antwort": "bügeleisen",
+    "umschreibung": "Heiß, schwer und der Feind jeder Falte",
     "schwierigkeit": 2
   },
   {
     "id": "de-0169",
-    "antwort": "handschuhe",
-    "umschreibung": "Winterkleidung mit fünf Fingern, meist paarweise aus Wolle oder Leder",
+    "antwort": "schneemann",
+    "umschreibung": "Hat eine Karotte als Nase und schmilzt im März",
     "schwierigkeit": 2
   },
   {
     "id": "de-0170",
-    "antwort": "sandkasten",
-    "umschreibung": "Kiste auf dem Spielplatz, in der Kleinkinder mit Schaufel und Eimer buddeln",
-    "schwierigkeit": 2
-  },
-  {
-    "id": "de-0171",
-    "antwort": "muskatnuss",
-    "umschreibung": "Hartes, braunes Gewürz, das man über Kartoffelpüree reibt",
+    "antwort": "pusteblume",
+    "umschreibung": "Ein Atemzug, und hundert kleine Fallschirme fliegen davon",
     "schwierigkeit": 3
   },
   {
+    "id": "de-0171",
+    "antwort": "achterbahn",
+    "umschreibung": "Fahrt mit Loopings, bei der man freiwillig schreit",
+    "schwierigkeit": 2
+  },
+  {
     "id": "de-0172",
-    "antwort": "polarlicht",
-    "umschreibung": "Grün leuchtende Schleier am Nachthimmel im hohen Norden",
+    "antwort": "tropfstein",
+    "umschreibung": "Höhlenzapfen, der in hundert Jahren kaum einen Zentimeter wächst",
     "schwierigkeit": 3
   },
   {
     "id": "de-0173",
-    "antwort": "fledermaus",
-    "umschreibung": "Nachtaktives Säugetier, das mit Ultraschall jagt und kopfüber schläft",
+    "antwort": "spinnweben",
+    "umschreibung": "Feine Fäden in der Zimmerecke, ein Staubfänger",
     "schwierigkeit": 3
   },
   {
     "id": "de-0174",
-    "antwort": "hufschmied",
-    "umschreibung": "Handwerker, der Pferden neue Eisen anpasst und annagelt",
+    "antwort": "handbremse",
+    "umschreibung": "Hebel, der das geparkte Auto am Hang festhält",
     "schwierigkeit": 3
   },
   {
     "id": "de-0175",
-    "antwort": "ameisenbär",
-    "umschreibung": "Säugetier mit langer, röhrenförmiger Schnauze und klebriger Zunge, das Termiten frisst",
+    "antwort": "zahnbürste",
+    "umschreibung": "Täglich zweimal im Mund, wird aber nie gegessen",
     "schwierigkeit": 3
   }
 ]
