@@ -9,23 +9,17 @@ const VOTE_MS = 25000;
 const RESULT_MS = 3500;
 const TURNEND_MS = 5000;
 
-function diffOk(pd) {
-  if (pd === 1) return [1];
-  if (pd === 3) return [2, 3];
-  return [1, 2];
-}
-
 function drawWords(game, E, p) {
   const r = game.round;
   const words = [];
   let useTr = p.lang === 'tr' ? true : p.lang === 'de' ? false : Math.random() < 0.5;
-  const ok = diffOk(p.diff || 2);
   r.cfg.lens.forEach((len) => {
     const lang = useTr ? 'tr' : 'de';
     const file = 'kelime_' + lang;
     const loc = lang === 'tr' ? 'tr-TR' : 'de-DE';
     const lenOf = (w) => [...w.antwort.toLocaleUpperCase(loc)].length;
-    const w = E.ctx.content.draw(file, (x) => lenOf(x) === len, (x) => ok.indexOf(x.schwierigkeit) >= 0);
+    // Alle bekommen dieselbe Mischung aus leichten, mittleren und schweren Wörtern (faire Punkte)
+    const w = E.ctx.content.draw(file, (x) => lenOf(x) === len);
     if (w) {
       words.push({ id: w.id, a: [...upper(w.antwort, lang)], lang: lang, desc: w.umschreibung, len: len });
     }

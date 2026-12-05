@@ -20,11 +20,9 @@ function katIcon(k, c, w) {
   return '<svg aria-hidden="true" width="' + w + '" height="' + w + '" viewBox="0 0 24 24" fill="none" stroke="' + c + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + (KAT_ICON[k] || KAT_ICON.gegenstand) + '</svg>';
 }
 
-function diffOk(pd) { return pd === 1 ? [1, 2] : pd === 3 ? [2, 3] : [1, 2, 3]; }
-
-function drawTerm(game, E, kat, actor) {
-  const ok = diffOk((actor && actor.diff) || 2);
-  return E.ctx.content.draw('pantomime', (x) => x.kategorie === kat, (x) => ok.indexOf(x.schwierigkeit) >= 0);
+// Alle bekommen dieselbe Mischung aus leichten und schweren Begriffen
+function drawTerm(game, E, kat) {
+  return E.ctx.content.draw('pantomime', (x) => x.kategorie === kat);
 }
 
 function guessersOf(game, actorId) {

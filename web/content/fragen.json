@@ -5,11 +5,6 @@
     "tr": "{name} eve gelince ilk ne der?"
   },
   {
-    "id": "f-0002",
-    "de": "Was isst {name} am liebsten?",
-    "tr": "{name} en çok hangi yemeği sever?"
-  },
-  {
     "id": "f-0003",
     "de": "Welchen Satz sagt {name} am häufigsten?",
     "tr": "{name} en sık hangi cümleyi söyler?"
@@ -35,11 +30,6 @@
     "tr": "{name} hayatta asla ne yapmaz?"
   },
   {
-    "id": "f-0008",
-    "de": "Welche App öffnet {name} am häufigsten?",
-    "tr": "{name} telefonda en sık hangi uygulamayı açar?"
-  },
-  {
     "id": "f-0009",
     "de": "Was macht {name} im Türkei-Urlaub als Erstes?",
     "tr": "{name} Türkiye tatilinde ilk ne yapar?"
@@ -48,16 +38,6 @@
     "id": "f-0010",
     "de": "Was vermisst {name} in Deutschland am meisten aus der Türkei?",
     "tr": "{name} Almanya'da Türkiye'den en çok neyi özler?"
-  },
-  {
-    "id": "f-0011",
-    "de": "Für welchen Fußballverein ist {name}?",
-    "tr": "{name} hangi takımı tutar?"
-  },
-  {
-    "id": "f-0012",
-    "de": "Was schaut {name} am liebsten im Fernsehen?",
-    "tr": "{name} televizyonda en çok ne izlemeyi sever?"
   },
   {
     "id": "f-0013",
@@ -73,11 +53,6 @@
     "id": "f-0015",
     "de": "Was macht {name} am Bayram-Morgen als Erstes?",
     "tr": "{name} bayram sabahı ilk ne yapar?"
-  },
-  {
-    "id": "f-0016",
-    "de": "Bei welcher Süßigkeit kann {name} nicht Nein sagen?",
-    "tr": "{name} hangi tatlıya hayır diyemez?"
   },
   {
     "id": "f-0017",
@@ -115,16 +90,6 @@
     "tr": "{name} tatile giderken bavula ilk neyi koyar?"
   },
   {
-    "id": "f-0024",
-    "de": "Welches Getränk trinkt {name} am meisten?",
-    "tr": "{name} en çok hangi içeceği içer?"
-  },
-  {
-    "id": "f-0025",
-    "de": "Wie viele Gläser Tee trinkt {name} am Tag?",
-    "tr": "{name} günde kaç bardak çay içer?"
-  },
-  {
     "id": "f-0026",
     "de": "Was macht {name} am Sonntag am liebsten?",
     "tr": "{name} pazar günleri en çok ne yapmayı sever?"
@@ -140,29 +105,14 @@
     "tr": "{name} ailede herkesten daha iyi ne yapar?"
   },
   {
-    "id": "f-0029",
-    "de": "Wann geht {name} meistens schlafen?",
-    "tr": "{name} genelde saat kaçta yatar?"
-  },
-  {
     "id": "f-0030",
     "de": "Was sagt {name} als Erstes, wenn er/sie ans Telefon geht?",
     "tr": "{name} telefonu açınca ilk ne der?"
   },
   {
-    "id": "f-0031",
-    "de": "Was bestellt {name} beim Döner-Laden?",
-    "tr": "{name} dönerciye gidince ne sipariş eder?"
-  },
-  {
     "id": "f-0032",
     "de": "Welchen Film oder welche Serie hat {name} schon unzählige Male gesehen?",
     "tr": "{name} hangi filmi ya da diziyi defalarca izlemiştir?"
-  },
-  {
-    "id": "f-0033",
-    "de": "Welches Tier mag {name} überhaupt nicht?",
-    "tr": "{name} hangi hayvandan hiç hoşlanmaz?"
   },
   {
     "id": "f-0034",
@@ -175,19 +125,9 @@
     "tr": "{name} bütün gün boş olsa ne yapardı?"
   },
   {
-    "id": "f-0036",
-    "de": "Was isst {name} zum Frühstück?",
-    "tr": "{name} kahvaltıda ne yer?"
-  },
-  {
     "id": "f-0037",
     "de": "Was sagt {name}, wenn jemand zu spät kommt?",
     "tr": "{name} biri geç kalınca ne der?"
-  },
-  {
-    "id": "f-0038",
-    "de": "Welches Gericht kocht {name} am besten?",
-    "tr": "{name} en iyi hangi yemeği yapar?"
   },
   {
     "id": "f-0039",
@@ -198,11 +138,6 @@
     "id": "f-0040",
     "de": "Was würde {name} auf eine einsame Insel mitnehmen?",
     "tr": "{name} ıssız bir adaya ne götürürdü?"
-  },
-  {
-    "id": "f-0041",
-    "de": "Was isst {name} als Erstes, wenn er/sie in der Türkei ankommt?",
-    "tr": "{name} Türkiye'ye varınca ilk ne yer?"
   },
   {
     "id": "f-0042",
@@ -220,11 +155,6 @@
     "tr": "{name} gol olunca hemen ne yapar?"
   },
   {
-    "id": "f-0045",
-    "de": "Welchen Fußballspieler findet {name} am besten?",
-    "tr": "{name} en çok hangi futbolcuyu beğenir?"
-  },
-  {
     "id": "f-0046",
     "de": "Bei wie viel Prozent Akku wird {name} nervös?",
     "tr": "{name} telefonun şarjı yüzde kaça düşünce panik yapar?"
@@ -233,11 +163,6 @@
     "id": "f-0047",
     "de": "Was macht {name}, wenn Gäste kommen?",
     "tr": "{name} misafir gelince ne yapar?"
-  },
-  {
-    "id": "f-0048",
-    "de": "Was bietet {name} Gästen als Erstes an?",
-    "tr": "{name} misafire ilk ne ikram eder?"
   },
   {
     "id": "f-0049",
@@ -280,16 +205,6 @@
     "tr": "{name} evde sürekli neyi arar?"
   },
   {
-    "id": "f-0057",
-    "de": "Welches Gemüse mag {name} gar nicht?",
-    "tr": "{name} hangi sebzeyi hiç sevmez?"
-  },
-  {
-    "id": "f-0058",
-    "de": "Wie trinkt {name} den Tee?",
-    "tr": "{name} çayı nasıl içer?"
-  },
-  {
     "id": "f-0059",
     "de": "Was macht {name} in den ersten fünf Minuten am Strand?",
     "tr": "{name} plaja varınca ilk beş dakikada ne yapar?"
@@ -325,11 +240,6 @@
     "tr": "{name} gece mutfağa gidince ne atıştırır?"
   },
   {
-    "id": "f-0066",
-    "de": "Was muss {name} immer im Kühlschrank haben?",
-    "tr": "{name} buzdolabında neyin bitmesine dayanamaz?"
-  },
-  {
     "id": "f-0067",
     "de": "Was macht {name} auf einer langen Autofahrt?",
     "tr": "{name} uzun araba yolculuğunda ne yapar?"
@@ -338,11 +248,6 @@
     "id": "f-0068",
     "de": "Was fragt {name} auf der Fahrt in die Türkei am häufigsten?",
     "tr": "{name} Türkiye yolunda en çok ne sorar?"
-  },
-  {
-    "id": "f-0069",
-    "de": "Welche Musik macht {name} im Auto an?",
-    "tr": "{name} arabada hangi müziği açar?"
   },
   {
     "id": "f-0070",
@@ -385,11 +290,6 @@
     "tr": "{name} pikniğe ne götürür?"
   },
   {
-    "id": "f-0078",
-    "de": "Welches Emoji schickt {name} am häufigsten?",
-    "tr": "{name} en sık hangi emojiyi gönderir?"
-  },
-  {
     "id": "f-0079",
     "de": "Was schreibt {name} am häufigsten in die Familiengruppe?",
     "tr": "{name} aile grubuna en çok ne yazar?"
@@ -423,11 +323,6 @@
     "id": "f-0085",
     "de": "Welches Haustier hätte {name} gern?",
     "tr": "{name} hangi evcil hayvanı beslemek isterdi?"
-  },
-  {
-    "id": "f-0086",
-    "de": "Bis wann schläft {name} am Wochenende?",
-    "tr": "{name} hafta sonu saat kaça kadar uyur?"
   },
   {
     "id": "f-0087",
@@ -475,11 +370,6 @@
     "tr": "{name} çocukken hangi çizgi filme bayılırdı?"
   },
   {
-    "id": "f-0096",
-    "de": "Welche Jahreszeit mag {name} am liebsten?",
-    "tr": "{name} en çok hangi mevsimi sever?"
-  },
-  {
     "id": "f-0097",
     "de": "Was macht {name} als Erstes, wenn es schneit?",
     "tr": "{name} kar yağınca ilk ne yapar?"
@@ -510,11 +400,6 @@
     "tr": "{name} en çok hangi sesten rahatsız olur?"
   },
   {
-    "id": "f-0103",
-    "de": "Von welchem Essen nimmt {name} immer Nachschlag?",
-    "tr": "{name} hangi yemekten hep ikinci tabak alır?"
-  },
-  {
     "id": "f-0104",
     "de": "Mit welchem Hobby würde {name} gern anfangen?",
     "tr": "{name} hangi hobiye başlamak isterdi?"
@@ -540,13 +425,128 @@
     "tr": "{name} asla neyi atmaz?"
   },
   {
-    "id": "f-0109",
-    "de": "Was kauft {name} beim Bakkal oder Kiosk am liebsten?",
-    "tr": "{name} bakkala gidince en çok ne alır?"
+    "id": "f-0111",
+    "de": "Was hat sich {name} als Kind am meisten gewünscht?",
+    "tr": "{name} çocukken en çok ne istemişti?"
   },
   {
-    "id": "f-0110",
-    "de": "Welche Eissorte nimmt {name} immer?",
-    "tr": "{name} dondurmacıda hep hangi çeşidi seçer?"
+    "id": "f-0112",
+    "de": "Worauf ist {name} insgeheim richtig stolz?",
+    "tr": "{name} içten içe en çok neyle gurur duyuyor?"
+  },
+  {
+    "id": "f-0113",
+    "de": "Welches Essen hat {name} früher gehasst und mag es heute?",
+    "tr": "{name} eskiden hangi yemeği sevmezdi ama şimdi seviyor?"
+  },
+  {
+    "id": "f-0114",
+    "de": "Wofür würde {name} mitten in der Nacht aufstehen?",
+    "tr": "{name} gecenin bir yarısı ne için kalkardı?"
+  },
+  {
+    "id": "f-0115",
+    "de": "Was macht {name}, was sonst niemand in der Familie macht?",
+    "tr": "{name} ailede başka kimsenin yapmadığı ne yapar?"
+  },
+  {
+    "id": "f-0116",
+    "de": "Wovor hatte {name} als Kind Angst?",
+    "tr": "{name} çocukken neden korkardı?"
+  },
+  {
+    "id": "f-0117",
+    "de": "Welche Fähigkeit hätte {name} gern über Nacht?",
+    "tr": "{name} bir gecede hangi beceriyi öğrenmek isterdi?"
+  },
+  {
+    "id": "f-0118",
+    "de": "Was war das schönste Geschenk, das {name} je bekommen hat?",
+    "tr": "{name} şimdiye kadar aldığı en güzel hediye neydi?"
+  },
+  {
+    "id": "f-0119",
+    "de": "Welchen Ort aus der Kindheit vermisst {name} am meisten?",
+    "tr": "{name} çocukluğundan en çok hangi yeri özlüyor?"
+  },
+  {
+    "id": "f-0120",
+    "de": "Welche Erfindung findet {name} total überflüssig?",
+    "tr": "{name} hangi icadı tamamen gereksiz buluyor?"
+  },
+  {
+    "id": "f-0121",
+    "de": "Welches Lied passt am besten zu {name}?",
+    "tr": "{name} için en uygun şarkı hangisi?"
+  },
+  {
+    "id": "f-0122",
+    "de": "Was würde {name} in einer eigenen Kochshow kochen?",
+    "tr": "{name} kendi yemek programında ne pişirirdi?"
+  },
+  {
+    "id": "f-0123",
+    "de": "In welcher Sache könnte {name} einen Rekord aufstellen?",
+    "tr": "{name} hangi konuda rekor kırabilirdi?"
+  },
+  {
+    "id": "f-0124",
+    "de": "Was kann {name} einfach nicht lernen, so oft er/sie es auch versucht?",
+    "tr": "{name} hangi şeyi bir türlü öğrenemiyor?"
+  },
+  {
+    "id": "f-0125",
+    "de": "Was würde {name} in einem Museum über sich selbst ausstellen?",
+    "tr": "{name} kendi müzesinde ne sergilerdi?"
+  },
+  {
+    "id": "f-0126",
+    "de": "Welche Geschichte aus der Kindheit erzählt {name} immer wieder?",
+    "tr": "{name} çocukluğundan hangi anıyı tekrar tekrar anlatır?"
+  },
+  {
+    "id": "f-0127",
+    "de": "Welche Farbe hätte das Traumauto von {name}?",
+    "tr": "{name} hayalindeki arabanın rengi ne olurdu?"
+  },
+  {
+    "id": "f-0128",
+    "de": "Was würde {name} im Restaurant niemals bestellen?",
+    "tr": "{name} bir restoranda asla ne sipariş etmez?"
+  },
+  {
+    "id": "f-0129",
+    "de": "In welchem Jahrzehnt hätte {name} gern gelebt?",
+    "tr": "{name} hangi yıllarda yaşamak isterdi?"
+  },
+  {
+    "id": "f-0130",
+    "de": "Welchen Promi würde {name} gern einmal treffen?",
+    "tr": "{name} hangi ünlüyle tanışmak isterdi?"
+  },
+  {
+    "id": "f-0131",
+    "de": "Welche Aufgabe übernimmt {name} immer, wenn die Familie verreist?",
+    "tr": "{name} aile yolculuğa çıkınca hep hangi görevi üstlenir?"
+  },
+  {
+    "id": "f-0132",
+    "de": "Was hat {name} zuletzt neu gelernt?",
+    "tr": "{name} en son yeni ne öğrendi?"
+  },
+  {
+    "id": "f-0133",
+    "de": "Welches Wort benutzt {name} auf eine ganz eigene Art?",
+    "tr": "{name} hangi kelimeyi kendine has şekilde kullanır?"
+  },
+  {
+    "id": "f-0134",
+    "de": "Was würde {name} in eine Zeitkapsel für die Familie legen?",
+    "tr": "{name} aile için bir zaman kapsülüne ne koyardı?"
+  },
+  {
+    "id": "f-0135",
+    "de": "Wofür bekommt {name} von anderen am meisten Lob?",
+    "tr": "{name} en çok ne için övgü alır?"
   }
 ]

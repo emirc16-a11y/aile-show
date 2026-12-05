@@ -57,9 +57,10 @@ function joinScreen() {
       (joinError ? '<div class="perr">' + esc(joinError) + '</div>' : '') +
       '<div class="vs" style="--g:8px"><label class="plabel" for="name">' + t(lang, 'deinName') + '</label>' +
       '<input id="name" class="pinput" maxlength="16" autocomplete="nickname" enterkeyhint="done" placeholder="' + esc(t(lang, 'namePh')) + '" value="' + esc(profile.name) + '"></div>' +
-      '<div class="vs" style="--g:8px"><div class="plabel">' + t(lang, 'sprache') + '</div>' + seg('lang', [['tr', 'Türkçe'], ['de', 'Deutsch'], ['mix', t(lang, 'langOptMIX')]], profile.lang) + '</div>' +
-      '<div class="vs" style="--g:8px"><div class="plabel">' + t(lang, 'schwierigkeit') + '</div>' + seg('diff', [[1, t(lang, 'leicht')], [2, t(lang, 'mittel')], [3, t(lang, 'schwer')]], profile.diff) + '</div>' +
-      '<div class="vs" style="--g:8px"><div class="plabel">' + t(lang, 'anrede') + '</div>' + seg('pron', [['er', t(lang, 'pronEr')], ['sie', t(lang, 'pronSie')], ['', t(lang, 'pronName')]], profile.pron) + '</div>' +
+      '<div class="vs" style="--g:8px"><div class="plabel" style="font-weight:700;color:#fff">' + t(lang, 'sprache') + '</div>' + seg('lang', [['tr', 'Türkçe'], ['de', 'Deutsch'], ['mix', t(lang, 'langOptMIX')]], profile.lang) +
+      '<div class="psoft small">' + t(lang, 'spracheHint') + '</div></div>' +
+      '<div class="vs" style="--g:8px"><div class="plabel" style="font-weight:700;color:#fff">' + t(lang, 'anrede') + '</div>' + seg('pron', [['er', t(lang, 'pronEr')], ['sie', t(lang, 'pronSie')], ['', t(lang, 'pronName')]], profile.pron) +
+      '<div class="psoft small">' + t(lang, 'anredeHint') + '</div></div>' +
       '<div class="pbottom">' + '<button type="button" class="pbtn gold" data-ui="join"><span class="pbtn-l">' + t(lang, 'losGehts') + '</span></button></div>',
   };
 }
