@@ -39,8 +39,13 @@ class MainActivity : Activity() {
         s.domStorageEnabled = true
         s.mediaPlaybackRequiresUserGesture = false
         s.cacheMode = WebSettings.LOAD_DEFAULT
-        s.loadWithOverviewMode = true
-        s.useWideViewPort = true
+        // Keine Zoom-Automatik: die Webseite passt die Bühne selbst an den Bildschirm an
+        s.loadWithOverviewMode = false
+        s.useWideViewPort = false
+        s.setSupportZoom(false)
+        s.builtInZoomControls = false
+        s.textZoom = 100
+        WebView.setWebContentsDebuggingEnabled(true)
         s.userAgentString = s.userAgentString + " AileShowTV/1.0"
 
         web.addJavascriptInterface(Bridge(), "AileApp")

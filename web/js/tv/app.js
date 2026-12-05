@@ -35,12 +35,20 @@ let lastTickSec = {};
 
 // ---------- Bühne einpassen (5 % Rand gegen Overscan) ----------
 function fit() {
-  const w = window.innerWidth, h = window.innerHeight;
+  // clientWidth/visualViewport statt innerWidth: der Fire-TV-WebView meldet bei
+  // überstehendem Inhalt eine zu große innerWidth und die Bühne wird zu groß.
+  const de = document.documentElement;
+  const vv = window.visualViewport;
+  const w = (vv && vv.width) || de.clientWidth || window.innerWidth;
+  const h = (vv && vv.height) || de.clientHeight || window.innerHeight;
   const s = Math.min(w / 1280, h / 720) * 0.95;
   wrap.style.transform = 'translate(' + Math.round((w - 1280 * s) / 2) + 'px,' + Math.round((h - 720 * s) / 2) + 'px) scale(' + s + ')';
 }
 window.addEventListener('resize', fit);
+window.addEventListener('load', fit);
+if (window.visualViewport) window.visualViewport.addEventListener('resize', fit);
 fit();
+setTimeout(fit, 500);
 
 function L() { return settings.tvLang; }
 
